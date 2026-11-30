@@ -1,53 +1,48 @@
-# Radar VoltSync — anúncios abertos (2026-11-27)
+# Radar VoltSync — anúncios abertos (2026-11-30)
 
-Fontes: BASE via browser (360 anúncios lidos desde 2026-11-24), BidsFactory. Candidatos: 56.
+Fontes: BASE via browser (200 anúncios lidos desde 2026-11-27), BidsFactory. Candidatos: 39.
 
 | Classe | Entidade | Objeto | Preço base (€) | Prazo propostas | Procedimento | CPV | N.º DR | Link |
 |---|---|---|---|---|---|---|---|---|
-| A | Universidade do Minho | Aquisição de equipamentos e serviços associados à implementação da Infraestrutura ativa de Comunicações para o Edifício  | 18 501 | 2026-12-04 | Concurso público | 32420000-3 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461046 |
-| B | BIKINNOV - Bike Value Innovation Center - Association | Software de Auxílio e Criação de estruturas de suporte para Fabrico Aditivo LPBF | 47 000 | 2026-12-02 | Concurso público | 48100000-9 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461109 |
-| B | BIKINNOV - Bike Value Innovation Center - Association | Eixo Desenvolvimento de Produto  Software de Simulação Eletrónica | 8 855 | 2026-12-02 | Concurso público | 48900000-7 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461108 |
-| B | Unidade Local de Saúde de São José, E. P. E. | Aquisição de rede de Dados Redundantes, suportada em fibra óptica com acesso Internet, ULS São José, 2026-2027 | 93 360 | 2026-12-03 | Concurso público | 64200000-8 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461264 |
-| B | Município de Elvas | Elaboração de Projeto de Execução para a Requalificação da Piscina Municipal Coberta de Elvas – Especialidades. | 7 500 | 2026-12-04 | Concurso público | 71242000-6 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461272 |
-| B | Unidade Local de Saúde do Oeste, EPE | Aquisição de Software de Gestão Documental e Processual para a ULSO, E.P.E. | 75 000 | 2026-12-04 | Concurso público | 48311000-1 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460972 |
-| B | Fundação INATEL | AQUISIÇÃO DE SERVIÇOS DE DESENVOLVIMENTO DE PLATAFORMA DE GESTÃO DE CANDIDATURAS DOS CENTROS DE CULTURA E DESPORTO (EIXO | 102 800 | 2026-12-08 | Concurso público | 72262000-9 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460997 |
-| B | Gestão e Obras do Porto, EM | Fiscalização da Requalificação das Ruas Guedes Azevedo e Bonjardim  Troço 2 | 204 168 | 2026-12-16 | Concurso público | 71520000-9 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461149 |
-| B | AgdA - Águas Públicas do Alentejo, SA | Fiscalização, Coordenação de Segurança em Obra e Coordenação de Gestão Ambiental e Acompanhamento Arqueológico da Emprei | 189 000 | 2026-12-23 | Concurso público | 71300000-1 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=459076 |
+| B | Instituto Superior de Economia e Gestão | Aquisição de Serviços de apoio ao desenvolvimento de soluções tecnológicas e de Sistemas de Informação  | 172 000 | 2026-12-09 | Concurso público | 72200000-7 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461371 |
+| B | Município de Bragança | Elaboração do projeto de execução para a reconversão de uma antiga residência de estudantes em habitação | 60 000 | 2026-12-11 | Concurso público | 71240000-2 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461389 |
+| B | Município de Bragança | Projeto de execução Para Reabilitação de 3 moradias, localizadas na Rua Luís Lobo, n.ºs 34, 32 e 30 | 35 000 | 2026-12-11 | Concurso público | 71240000-2 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461387 |
+| B | Município de Santa Maria da Feira | Aquisição de Switches de Rede para DTI | 57 504 | 2026-12-18 | Concurso público | 30200000-1 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460427 |
+| B | Direção-Geral de Recursos Naturais, Segurança e Serviços Marítimos | Aquisição de solução integrada de segurança e infraestrutura de rede (Firewall NGFW em Alta Disponibilidade, Switching e | 198 661 | 2026-12-27 | Concurso público | 32420000-3 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461411 |
 | B | Penafiel Verde, EM | AQUISIÇÃO DE CONTADORES DE ÁGUA INTELIGENTES, MÓDULOS DE COMUNICAÇÃO E SOFTWARE DE GESTÃO DE DADOS – 2ª FASE | ? | 2026-12-28 | Concurso público | 38421100-3 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461298 |
-| B | Município de Vila Nova de Gaia | Aquisição de Serviços para Elaboração da Adaptação do Projeto de Execução da Via de Ligação VL10 - Troço Sul, entre a av | 102 500 | 2026-12-29 | Concurso público | 71250000-5 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461211 |
-| B | Município de Loulé | CONTRATAÇÃO DE SERVIÇOS DE ELABORAÇÃO DOS PROJETOS DE EXECUÇÃO, PARA A EMPREITADA DE “ARRUAMENTOS EM LOULÉ (VIADUTOS, AR | 15 000 | 2026-12-30 | Concurso público | 71242000-6 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461210 |
+| B | Comunidade Intermunicipal do Oeste | Servidores Tipo I | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/servidores-tipo-i-ted-873db8a987352823 |
 | B | Agência para a Gestão do Sistema Educativo, IP | Aquisição de serviços especializados de manutenção, suporte e evolução da solução de hiperautomação e inteligência artif | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/aquisicao-de-servicos-especializados-de-manutencao-ted-796defd16d305910 |
 | B | Município de Olhão | Aquisição de bens (Upgrade de Infraestrutura Tecnológica e Datacenter) | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/aquisicao-de-bens-upgrade-de-infraestrutura-tecnol-ted-4b1a6748a40aa3ab |
 
 ## Fora de perfil / só subempreitada (C)
 
+- Autoridade Tributária e Aduaneira — Aquisição de serviços de desenvolvimento aplicacional no âmbito da manutenção da Aplicação Móvel ATg — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461437
 - Águas do Norte, SA — PRC_0309/2026_GAE-P1310 - Acordo-Quadro de Aquisição de Serviços de Elaboração de Estudos e Projetos — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=459744
+- Instituto Nacional de Administração Pública, I.P. — Aquisição de serviços de desenvolvimento e implementação de uma solução digital para o Diagnóstico d — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=459526
+- Município de Vizela — Aquisição de serviços de aluguer de estruturas diversas - atividades culturais e artísticas — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461376
+- MUNICÍPIO DE VILA NOVA DE FAMALICÃO — Serviço de Cobrança débito direto e referência SIBS — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460423
+- Associaçao Regantes e Beneficiários do Vale do Lis — Projeto de Execução dos Blocos de Rega do Miguel e da Aroeira — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460014
+- Águas do Norte, SA — PRC_0383/2026_DAF - Aquisição de serviços postais e de entrega de encomendas para a Águas do Norte,  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461397
+- Serviços Partilhados do Ministério da Saúde, EPE — (DAG) Aquisição de serviços de desenvolvimento de novas funcionalidades no Portal Licenciamento+, do — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=452223
+- Serviços Partilhados do Ministério da Saúde, EPE — (DAG) Aquisição de serviços de desenvolvimento do novo website do INFARMED, I.P. (PRR) (20260267) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=452221
+- Serviços Partilhados do Ministério da Saúde, EPE — (DAG) Aquisição de serviços de desenvolvimento de novas funcionalidades no Portal Inspeção+, do INFA — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=452220
 - ASSOCIAÇÃO HUMANITÁRIA DOS BOMBEIROS VOLUNTÁRIOS DE PONTE DA BARCA — Aquisição Veículo Florestal de Combate a Incêndios — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461307
 - Município de Arcos de Valdevez — PO 573/2025 - RBCVM (Bloco 38) - Obras de alargamento e pavimentação em estradas e caminhos municipa — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461323
-- EPAL - Empresa Portuguesa das Águas Livres, SA — Aquisição de equipamento e material elétrico para a EPAL, por lotes — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=458733
-- Faz Cultura - Empresa Municipal de Cultura de Braga, EM — Aquisição de seguro de saúde para os colaboradores da empresa municipal para 12 meses — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461055
-- Município de Fafe — Aquisição de 3 viaturas com as caraterísticas mínimas constantes do Caderno de Encargos, com retoma  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461033
-- Município de Vizela — Aquisição de serviços de limpeza e higienização para o Centro de Saúde de Vizela para o ano 2027. — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461036
-- Município de Viseu — PAQ 393/2026  Aquisição de Luminárias LED para manutenção da Iluminação Pública - EDOC/2026/132919 — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461244
-- Unidade Local de Saúde do Alto Minho, EPE — Aquisição de Reagentes para Contagem de Leucócitos Residuais, c/colocação de equipamento (2027-2029) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460968
-- Instituto Nacional de Administração, IP — Aquisição de serviços de desenvolvimento e implementação de uma solução digital para o Diagnóstico d — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=459526
-- Universidade do Minho — Aquisição de mobiliário diverso para os espaços colaborativos da Escola de Ciências, designadamente  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461043
-- Universidade do Minho — Aquisição de licenciamento EasyVista SaaS e respetivos serviços de manutenção e suporte à Universida — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461042
-- Município de Amares — Prestação de serviços de operação, manutenção e conservação de estações elevatórias e vídeo inspeção — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461007
-- Município de Vila Nova de Famalicão — Serviço de Cobrança débito direto e referência SIBS — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460423
-- Município de Arcos de Valdevez — PF 1277/2026 - AQUISIÇÃO DE SERVIÇOS DE RECRUTAMENTO E SELEÇÃO DE RECURSOS HUMANOS (16 ASSISTENTES O — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461138
-- Município de Arcos de Valdevez — PF 1276/2026 - AQUISIÇÃO DE SERVIÇOS DE RECRUTAMENTO E SELEÇÃO DE RECURSOS HUMANOS (6 ASSISTENTES OP — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461137
-- Universidade do Minho — Aquisição de Bens e Serviços para Instalação de Infraestrutura Passiva de Comunicações nos Espaços d — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461045
-- Associaçao Regantes e Beneficiários do Vale do Lis — Projeto de Execução dos Blocos de Rega do Miguel e da Aroeira — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460014
-- Município de Braga — CP/37/26/DCP - Aquisição de material de pichelaria em regime de fornecimento contínuo  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461145
-- Município de Braga — CP/36/26/DCP - Aquisição de serviços de Conta Pré-Paga Wallet Digital — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461128
-- Universidade do Minho — Licenciamento e serviços de manutenção de sistemas balanceadores de carga BIG-IP da F5 — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461044
-- Município de Barcelos — CP02/2026 Prestação de Serviços na Área Funcional do Cemitério Municipal de Barcelos — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460977
-- TTSL - TRANSTEJO SOFLUSA, S.A. — Empreitada de Construção da Infraestrutura Elétrica para Ligação da Torre de Carregamento Rápido na  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461173
-- Município de Monção — Empreitada de ligação da ecopista à ecovia do rio Minho no Município de Monção — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461126
-- Município de Barcelos — Construção de Edifício - Espaço Multissensorial - Escola Básica e Secundária de Vila Cova — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=455497
-- Município de Barcelos — Processo n.º 34/2026.DCP - Construção da ETAR de Fragoso. — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=454122
-- Fundação INATEL — Aquisição de serviços de lavandaria em regime de outsourcing para as Unidades Hoteleiras da Fundação — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461176
-- Unidade Local Saúde de Braga, E.P.E. — Aquisição de material para tratamento de feridas por pressão negativa — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461103
-- Município de Penamacor — Projeto de Execução de Alteração e Ampliação do Edifício dos Bombeiros Voluntários de Penamacor — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461270
+- WEMOB, EM, SA — Locação operacional de 230 parquímetros com manutenção e plataforma de gestão centralizada — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=459899
+- Águas do Norte, SA — PRC_0339/2026_DEX - Fornecimento de Floculantes para as Estações de Tratamento da Águas do Norte, S. — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461426
 - Instituto de Informática, IP — 2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461294
+- Unidade Local de Saúde do Alto Ave, EPE — CP 29 1299/2026 - Prestação de serviços especializados em dados e inteligência artificial para a saú — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461439
+- Unidade Local de Saúde de Santo António, EPE — Concurso Público nº 1094/2026 - Aquisição de Material elétrico para a remodelação do Serviço de Imun — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461470
+- APDL - Administração dos Portos do Douro, Leixões e Viana do Castelo, SA — Empreitada de reconstrução do Cais da Ferradosa e estabilização dos taludes adjacentes — https://bidsfactory.com/en/tenders/empreitada-de-reconstrucao-do-cais-da-ferradosa-e-ted-29ee3cfa8b1461ff
+- EEM - Empresa de Electricidade da Madeira, SA — Lançamento de Infraestruturas Elétricas entre o Caminho de São Martinho e a Avenida Mário Soares — https://bidsfactory.com/en/tenders/lancamento-de-infraestruturas-eletricas-entre-o-ca-ted-dc82aeaa6ae1e9dd
+- Comunidade Intermunicipal do Oeste — Baixa Tensão Normal (BTN) — https://bidsfactory.com/en/tenders/baixa-tensao-normal-btn-ted-6b27431c9c00cdcb
+- Município de Vila Franca de Xira — Baixa Tensão Normal (BTN) — https://bidsfactory.com/en/tenders/baixa-tensao-normal-btn-ted-e73e405d2357474e
+- Externato Dom Fuas Roupinho, Lda — Lote 1 - Média Tensão — https://bidsfactory.com/en/tenders/lote-1-media-tensao-ted-471adcb08bd7c1de
+- Agência Portuguesa do Ambiente, IP — CONCURSO PARA ATRIBUIÇÃO DA CONCESSÃO DESTINADA À CAPTAÇÃO DE ÁGUA DO DOMÍNIO PÚBLICO HÍDRICO, NO RI — https://bidsfactory.com/en/tenders/concurso-para-atribuicao-da-concessao-destinada-a-ted-51449a181594ccef
+- Município da Covilhã — CONCESSÃO DO DIREITO DE USO PRIVATIVO DE ESPAÇO PÚBLICO, PARA A INSTALAÇÃO DE 11 POSTOS DE CARREGAME — https://bidsfactory.com/en/tenders/concessao-do-direito-de-uso-privativo-de-espaco-pu-base_gov_pt-4b90ba44ba5ee929
+- Agência Portuguesa do Ambiente, IP — ATRIBUIÇÃO DE CONCESSÃO DE CAPTAÇÃO DE ÁGUA, PARA A PRODUÇÃO DE ENERGIA HIDROELÉTRICA E CONCEPÇÃO, C — https://bidsfactory.com/en/tenders/atribuicao-de-concessao-de-captacao-de-agua-para-a-base_gov_pt-5c43266775e63ec4
+- Águas do Norte, SA — PRC_0292/2026_GAE-EB1391 - Empreitada de conceção-construção da ETAR da Nespereira II (Cinfães) — https://bidsfactory.com/en/tenders/prc_02922026_gae-eb1391-empreitada-de-concecao-con-base_gov_pt-b47a8a88230d22b4
+- Município de Arcos de Valdevez — PO 625/2026 - Expansão da rede de saneamento a Gondoriz e S. Cosme e S. Damião - Bacias 1 a 7 — https://bidsfactory.com/en/tenders/po-6252026-expansao-da-rede-de-saneamento-a-gondor-base_gov_pt-08eed4ceb808fe5c
+- Unidade Local de Saúde Barcelos/Esposende, E.P.E. — Concurso Público nº 17004726 - Empreitada de Ampliação do Bloco Operatório da Unidade Hospitalar da  — https://bidsfactory.com/en/tenders/concurso-publico-no-17004726-empreitada-de-ampliac-base_gov_pt-3d5c1d0d9834e270
+- RESINORTE - Valorização e Tratamento de Resíduos Sólidos, SA — ​​Construção da Nova Unidade de Triagem da RESINORTE, em Riba de Ave​ — https://bidsfactory.com/en/tenders/construcao-da-nova-unidade-de-triagem-da-resinorte-base_gov_pt-76cca3ad857caa2d
+- Agência Portuguesa do Ambiente, IP — ATRIBUIÇÃO DE CONCESSÃO DE CAPTAÇÃO DE ÁGUA, PARA A PRODUÇÃO DE ENERGIA HIDROELÉTRICA E CONCEPÇÃO, C — https://bidsfactory.com/en/tenders/atribuicao-de-concessao-de-captacao-de-agua-para-a-base_gov_pt-ff01145ec01684ba
