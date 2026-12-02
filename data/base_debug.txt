@@ -1,16 +1,13 @@
 title='Pesquisa'
-pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=107.0&query=tipocontrato%3D0%26desdedatapublicacao%3D27-11-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
+pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=141.0&query=tipocontrato%3D0%26desdedatapublicacao%3D29-11-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
 pagina 1 (DOM): 25 linhas; primeira pub=30-11-2026; ultima pub=30-11-2026
-exemplo=[{'origem': 'BASE', 'id': '461476', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461476', 'titulo': 'Aquisição, por lotes, de duas viaturas comerciais de mercadorias, destinadas às Unidades de Espaços Verdes e Ambiente e Cultura.', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Município do Entroncamento', 'preco_base': 89000.0, 'publicado': '30-11-2026'}, {'origem': 'BASE', 'id': '461475', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461475', 'titulo': 'Beneficiação e Reabilitação de Estradas do Concelho - Pesos e Quintas de Trás da Serra - Freguesia de Sul', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Município de São Pedro do Sul', 'preco_base': 97305.44, 'publicado': '30-11-2026'}]
-form_base={'type': 'search_anuncios', 'version': '107.0', 'query': 'tipocontrato=0&desdedatapublicacao=27-11-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
-ajax status=200 inicio='\t\t\t\t\t{ "total": 256011, "items": [{"basePrice":"89.000,00 €","contractingProcedureType":"Concurso público","contractingEntity":"Município do Entroncamento","drPublicationDate":"30-11-2026","contractDesignation":"Aquisição, por lotes, de duas viaturas comerciais de mercadorias, destinadas às Unidades de Espaços Verdes e Ambiente e Cultura.","proposalDeadline":"09-12-2026","id":461476,"type":"Anúncio de procedimento"},{"basePrice":"97.305,44 €","contractingProcedureType":"Concurso público","contractingEntity":"Município de São Pedro do Sul","drPublicationDate":"30-11-2026","contractDesignation":'
+exemplo=[{'origem': 'BASE', 'id': '461520', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461520', 'titulo': 'Aquisição de serviços de recolha de águas residuais', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Câmara Municipal de Santa Cruz', 'preco_base': 132000.0, 'publicado': '30-11-2026'}, {'origem': 'BASE', 'id': '461519', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461519', 'titulo': 'Fornecimento de Gás Natural para Alimentar a Instalação e Equipamentos Municipais no Complexo de Desporto e Lazer', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Município de Estarreja', 'preco_base': 180110.8, 'publicado': '30-11-2026'}]
+form_base={'type': 'search_anuncios', 'version': '141.0', 'query': 'tipocontrato=0&desdedatapublicacao=29-11-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
+ajax status=200 inicio='\t\t\t\t\t{ "total": 256047, "items": [{"basePrice":"132.000,00 €","contractingProcedureType":"Concurso público","contractingEntity":"Câmara Municipal de Santa Cruz","drPublicationDate":"30-11-2026","contractDesignation":"Aquisição de serviços de recolha de águas residuais","proposalDeadline":"06-12-2026","id":461520,"type":"Anúncio de procedimento"},{"basePrice":"180.110,80 €","contractingProcedureType":"Concurso público","contractingEntity":"Município de Estarreja","drPublicationDate":"30-11-2026","contractDesignation":"Fornecimento de Gás Natural para Alimentar a Instalação e Equipamentos Munici'
 pagina 1 (ajax): 20 linhas; ultima pub=30-11-2026
 pagina 2 (ajax): 20 linhas; ultima pub=30-11-2026
 pagina 3 (ajax): 20 linhas; ultima pub=30-11-2026
 pagina 4 (ajax): 20 linhas; ultima pub=30-11-2026
-pagina 5 (ajax): 20 linhas; ultima pub=27-11-2026
-pagina 6 (ajax): 20 linhas; ultima pub=27-11-2026
+pagina 5 (ajax): 20 linhas; ultima pub=30-11-2026
+pagina 6 (ajax): 20 linhas; ultima pub=30-11-2026
 pagina 7 (ajax): 20 linhas; ultima pub=27-11-2026
-pagina 8 (ajax): 20 linhas; ultima pub=27-11-2026
-pagina 9 (ajax): 20 linhas; ultima pub=27-11-2026
-pagina 10 (ajax): 20 linhas; ultima pub=26-11-2026
