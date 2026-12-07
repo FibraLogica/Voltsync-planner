@@ -1,7 +1,7 @@
-  a descarregar https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100621-727acaab/contratos2025.zip
+  a descarregar https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261206-100646-28b909b7/contratos2025.zip
   ficheiros no zip: ['Contratos2025.json']
-  registos: 248363
-  a descarregar https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261129-100608-43775856/contratos2026.zip
+  registos: 248420
+  a descarregar https://dados.gov.pt/s/resources/contratos-publicos-portal-base-impic-contratos-de-2012-a-2026/20261206-100633-954b5d3b/contratos2026.zip
   ficheiros no zip: ['Contratos2026.json']
-  registos: 222911
-OK: 1831 registos selecionados de 471274.
+  registos: 226842
+OK: 1829 registos selecionados de 475262.
