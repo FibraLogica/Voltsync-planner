@@ -1,11 +1,17 @@
 title='Pesquisa'
-pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=154.0&query=tipocontrato%3D0%26desdedatapublicacao%3D05-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
-pagina 1 (DOM): 25 linhas; primeira pub=07-12-2026; ultima pub=07-12-2026
-exemplo=[{'origem': 'BASE', 'id': '461919', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461919', 'titulo': 'Limpeza de instalações', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Centro de Formação Profissional para a Indústria de Cerâmica - Cencal', 'preco_base': 216000.0, 'publicado': '07-12-2026'}, {'origem': 'BASE', 'id': '461918', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461918', 'titulo': 'AQUISIÇÃO DE SERVIÇOS PARA REALIZAÇÃO DE TESTES DE GENÉTICA E OUTROS EXAMES ESPECIALIZADOS', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Unidade Local de Saúde de Entre Douro e Vouga, EPE', 'preco_base': 213826.2, 'publicado': '07-12-2026'}]
-form_base={'type': 'search_anuncios', 'version': '154.0', 'query': 'tipocontrato=0&desdedatapublicacao=05-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
-ajax status=200 inicio='\t\t\t\t\t{ "total": 256368, "items": [{"basePrice":"216.000,00 €","contractingProcedureType":"Concurso público","contractingEntity":"Centro de Formação Profissional para a Indústria de Cerâmica - Cencal","drPublicationDate":"07-12-2026","contractDesignation":"Limpeza de instalações","proposalDeadline":"18-12-2026","id":461919,"type":"Anúncio de procedimento"},{"basePrice":"213.826,20 €","contractingProcedureType":"Concurso público","contractingEntity":"Unidade Local de Saúde de Entre Douro e Vouga, EPE","drPublicationDate":"07-12-2026","contractDesignation":"AQUISIÇÃO DE SERVIÇOS PARA REALIZAÇÃO D'
-pagina 1 (ajax): 20 linhas; ultima pub=07-12-2026
-pagina 2 (ajax): 20 linhas; ultima pub=07-12-2026
-pagina 3 (ajax): 20 linhas; ultima pub=07-12-2026
-pagina 4 (ajax): 20 linhas; ultima pub=07-12-2026
-pagina 5 (ajax): 20 linhas; ultima pub=04-12-2026
+pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=154.0&query=tipocontrato%3D0%26desdedatapublicacao%3D06-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
+pagina 1 (DOM): 25 linhas; primeira pub=09-12-2026; ultima pub=09-12-2026
+exemplo=[{'origem': 'BASE', 'id': '462024', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462024', 'titulo': 'Fornecimento, por Lotes, de Material de Aterectomia e Intervenção Complexa', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Unidade Local de Saúde da Região de Aveiro, EPE', 'preco_base': 322730.0, 'publicado': '09-12-2026'}, {'origem': 'BASE', 'id': '462023', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462023', 'titulo': 'Prestação de serviços de manutenção e conservação de jardins e espaços verdes públicos', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'União das Freguesias de Sacavém e Prior Velho', 'preco_base': 180000.0, 'publicado': '09-12-2026'}]
+form_base={'type': 'search_anuncios', 'version': '154.0', 'query': 'tipocontrato=0&desdedatapublicacao=06-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
+ajax status=200 inicio='\t\t\t\t\t{ "total": 256455, "items": [{"basePrice":"322.730,00 €","contractingProcedureType":"Concurso público","contractingEntity":"Unidade Local de Saúde da Região de Aveiro, EPE","drPublicationDate":"09-12-2026","contractDesignation":"Fornecimento, por Lotes, de Material de Aterectomia e Intervenção Complexa","proposalDeadline":"06-01-2027","id":462024,"type":"Anúncio de procedimento"},{"basePrice":"180.000,00 €","contractingProcedureType":"Concurso público","contractingEntity":"União das Freguesias de Sacavém e Prior Velho","drPublicationDate":"09-12-2026","contractDesignation":"Prestação de s'
+pagina 1 (ajax): 20 linhas; ultima pub=09-12-2026
+pagina 2 (ajax): 20 linhas; ultima pub=09-12-2026
+pagina 3 (ajax): 20 linhas; ultima pub=09-12-2026
+pagina 4 (ajax): 20 linhas; ultima pub=09-12-2026
+pagina 5 (ajax): 20 linhas; ultima pub=09-12-2026
+pagina 6 (ajax): 20 linhas; ultima pub=07-12-2026
+pagina 7 (ajax): 20 linhas; ultima pub=07-12-2026
+pagina 8 (ajax): 20 linhas; ultima pub=07-12-2026
+pagina 9 (ajax): 20 linhas; ultima pub=07-12-2026
+pagina 10 (ajax): 20 linhas; ultima pub=07-12-2026
+pagina 11 (ajax): 20 linhas; ultima pub=04-12-2026
