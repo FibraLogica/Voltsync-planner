@@ -1,6 +1,6 @@
 {
- "gerado_em": "2026-12-09T19:26",
- "n": 38,
+ "gerado_em": "2026-12-10T21:21",
+ "n": 40,
  "anuncios": [
   {
    "origem": "BASE",
@@ -9,7 +9,7 @@
    "titulo": "Aquisição de Serviços de Upgrade da Infraestrutura de Computação – DataCenter para a Unidade Local de Saúde de Braga, E.P.E.",
    "tipo_ato": "Anúncio de procedimento",
    "procedimento": "Concurso público",
-   "entidade": "Serviços Partilhados do Ministério da Saúde, EPE",
+   "entidade": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
    "preco_base": 1014377.57,
    "publicado": "2026-12-07",
    "n_dr": null,
@@ -49,7 +49,7 @@
    "titulo": "Renovação do Software Assurance (SWA) da Central Telefónica",
    "tipo_ato": "Anúncio de procedimento",
    "procedimento": "Concurso público",
-   "entidade": "Câmara Municipal do Funchal",
+   "entidade": "Município do Funchal",
    "preco_base": 69062.5,
    "publicado": "2026-12-09",
    "categorias": [
@@ -59,6 +59,44 @@
    "objeto": "Renovação do Software Assurance (SWA) da Central Telefónica",
    "prazo_propostas": "9 dias.",
    "cpv": "48511000-3, Pacote de software para comunicações electrónicas",
+   "classe": "B"
+  },
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/servidor-para-inteligencia-artifical-ia-ted-82a5a3b1c0180324",
+   "titulo": "Servidor para Inteligência Artifical (IA)",
+   "titulo_en": "Server for Artificial Intelligence (AI)",
+   "titulo_pt": "Servidor para Inteligência Artifical (IA)",
+   "entidade": "Universidade de Coimbra",
+   "preco_base": null,
+   "publicado": "Dec 9, 2026",
+   "prazo_propostas": null,
+   "procedimento": null,
+   "cpv": null,
+   "n_dr": null,
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "classe": "B"
+  },
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/dag-aquisicao-de-servicos-para-administracao-de-in-ted-0550fa5e95070eb9",
+   "titulo": "(DAG) AQUISIÇÃO DE SERVIÇOS PARA ADMINISTRAÇÃO DE INFRAESTRUTURAS CLOUD (20260329)",
+   "titulo_en": "(DAG) ACQUISITION OF SERVICES FOR CLOUD INFRASTRUCTURE ADMINISTRATION (20260329)",
+   "titulo_pt": "(DAG) AQUISIÇÃO DE SERVIÇOS PARA ADMINISTRAÇÃO DE INFRAESTRUTURAS CLOUD (20260329)",
+   "entidade": "Serviços Partilhados do Ministério da Saúde, EPE",
+   "preco_base": null,
+   "publicado": "Dec 7, 2026",
+   "prazo_propostas": null,
+   "procedimento": null,
+   "cpv": null,
+   "n_dr": null,
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
    "classe": "B"
   },
   {
@@ -101,25 +139,6 @@
   },
   {
    "origem": "BidsFactory",
-   "url": "https://bidsfactory.com/en/tenders/servidores-tipo-i-ted-873db8a987352823",
-   "titulo": "Servidores Tipo I",
-   "titulo_en": "Type I Servers",
-   "titulo_pt": "Servidores Tipo I",
-   "entidade": "Comunidade Intermunicipal do Oeste",
-   "preco_base": null,
-   "publicado": "Nov 30, 2026",
-   "prazo_propostas": null,
-   "procedimento": null,
-   "cpv": null,
-   "n_dr": null,
-   "categorias": [
-    "software_ti"
-   ],
-   "minho": false,
-   "classe": "B"
-  },
-  {
-   "origem": "BidsFactory",
    "url": "https://bidsfactory.com/en/tenders/2326000040-aquisicao-de-servicos-de-backup-para-fe-ted-0aaa30a55b63f55e",
    "titulo": "2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029)",
    "titulo_en": "2326000040 - Acquisition of backup services for Microsoft 365 tools (2027-2029)",
@@ -139,22 +158,39 @@
   },
   {
    "origem": "BidsFactory",
-   "url": "https://bidsfactory.com/en/tenders/servidor-para-inteligencia-artifical-ia-ted-82a5a3b1c0180324",
-   "titulo": "Servidor para Inteligência Artifical (IA)",
-   "titulo_en": "Server for Artificial Intelligence (AI)",
-   "titulo_pt": "Servidor para Inteligência Artifical (IA)",
-   "entidade": "Universidade de Coimbra",
+   "url": "https://bidsfactory.com/en/tenders/2026289-concurso-limitado-por-previa-qualificacao-base_gov_pt-0a18592c7c8dbacd",
+   "titulo": "2026/289 - Concurso Limitado por Prévia Qualificação, com publicidade internacional, para a instituição de um Sistema de Aquisição Dinâmico para aquisição de licenciamento de software.",
+   "titulo_en": "2026/289 - Restricted tender with prior qualification, with international advertising, for the establishment of a Dynamic Purchasing System for the acquisition of software licensing.",
+   "titulo_pt": "2026/289 - Concurso Limitado por Prévia Qualificação, com publicidade internacional, para a instituição de um Sistema de Aquisição Dinâmico para aquisição de licenciamento de software.",
+   "entidade": "SPMS - Serviços Partilhados do Ministério da Saúde, E. P. E.",
    "preco_base": null,
-   "publicado": "Dec 9, 2026",
+   "publicado": "Mar 27, 2026",
    "prazo_propostas": null,
-   "procedimento": null,
-   "cpv": null,
-   "n_dr": null,
+   "procedimento": "Establishment of a dynamic purchasing system",
+   "cpv": "48900000-7",
+   "n_dr": "7764/2026",
    "categorias": [
     "software_ti"
    ],
    "minho": false,
    "classe": "B"
+  },
+  {
+   "origem": "BASE",
+   "id": "462028",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462028",
+   "titulo": "PRC_0284/2026_STE-Aquisição de Serviços de Auditoria da Certificação dos Sistemas de Gestão da Águas do Norte, S.A.",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Águas do Norte, SA",
+   "preco_base": 145000.0,
+   "publicado": "2026-12-10",
+   "categorias": [],
+   "minho": true,
+   "objeto": "PRC_0284/2026_STE-Aquisição de Serviços de Auditoria da Certificação dos Sistemas de Gestão da Águas do Norte, S.A.",
+   "prazo_propostas": "12 dias.",
+   "cpv": "79212000-3, Serviços de auditoria",
+   "classe": "C"
   },
   {
    "origem": "BASE",
@@ -205,10 +241,11 @@
    "preco_base": 73972.9,
    "publicado": "2026-12-07",
    "n_dr": null,
-   "cpv": null,
+   "cpv": "15331000-7, Produtos hortícolas transformados",
    "prazo_propostas": "2026-12-13",
    "categorias": [],
    "minho": true,
+   "objeto": "CP 043/2026 - aquisição de conservas e produtos hortícolas transformados, por lotes",
    "classe": "C"
   },
   {
@@ -254,7 +291,7 @@
    "titulo": "(DAG) Aquisição de serviços de desenvolvimento de novas funcionalidades no Portal Licenciamento+, do INFARMED, I.P. (PRR) (20260251)",
    "tipo_ato": "Anúncio de Alteração",
    "procedimento": "Concurso público",
-   "entidade": "Serviços Partilhados do Ministério da Saúde, EPE",
+   "entidade": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
    "preco_base": 508220.0,
    "publicado": "2026-12-07",
    "n_dr": null,
@@ -274,16 +311,17 @@
    "titulo": "(DAG) Aquisição de serviços de desenvolvimento do novo website do INFARMED, I.P. (PRR) (20260267)",
    "tipo_ato": "Anúncio de Alteração",
    "procedimento": "Concurso público",
-   "entidade": "Serviços Partilhados do Ministério da Saúde, EPE",
+   "entidade": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
    "preco_base": 400930.0,
    "publicado": "2026-12-07",
    "n_dr": null,
-   "cpv": null,
+   "cpv": "72500000-0, Serviços relacionados com a informática",
    "prazo_propostas": "2026-12-14",
    "categorias": [
     "software_ti"
    ],
    "minho": false,
+   "objeto": "(DAG) Aquisição de serviços de desenvolvimento do novo website do INFARMED, I.P. (PRR) (20260267)",
    "classe": "C"
   },
   {
@@ -293,7 +331,7 @@
    "titulo": "(DAG) Aquisição de serviços de desenvolvimento de novas funcionalidades no Portal Inspeção+, do INFARMED, I.P. (PRR) (20260268)",
    "tipo_ato": "Anúncio de Alteração",
    "procedimento": "Concurso público",
-   "entidade": "Serviços Partilhados do Ministério da Saúde, EPE",
+   "entidade": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
    "preco_base": 611735.0,
    "publicado": "2026-12-07",
    "n_dr": null,
@@ -385,7 +423,7 @@
    "titulo": "(DAG) AQUISIÇÃO DE SERVIÇOS PARA  ADMINISTRAÇÃO DE INFRAESTRUTURAS CLOUD (20260329)",
    "tipo_ato": "Anúncio de Alteração",
    "procedimento": "Concurso público",
-   "entidade": "Serviços Partilhados do Ministério da Saúde, EPE",
+   "entidade": "SPMS- Serviços Partilhados do M. da Saúde, E.P.E.",
    "preco_base": 567141.12,
    "publicado": "2026-12-07",
    "n_dr": null,
@@ -396,7 +434,6 @@
    ],
    "minho": false,
    "objeto": "(DAG) AQUISIÇÃO DE SERVIÇOS PARA ADMINISTRAÇÃO DE INFRAESTRUTURAS CLOUD (20260329)",
-   "url_bidsfactory": "https://bidsfactory.com/en/tenders/dag-aquisicao-de-servicos-para-administracao-de-in-ted-0550fa5e95070eb9",
    "classe": "C"
   },
   {
@@ -527,10 +564,28 @@
    "preco_base": 40000000.0,
    "publicado": "2026-12-07",
    "n_dr": null,
-   "cpv": null,
+   "cpv": "45222100-0, Construção de estação de tratamento de resíduos",
    "prazo_propostas": "2027-01-25",
    "categorias": [],
    "minho": true,
+   "objeto": "​​Construção da Nova Unidade de Triagem da RESINORTE, em Riba de Ave​",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "462035",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462035",
+   "titulo": "Aquisição de Teste Rápido para a pesquisa de Antigénio de Vírus Respiratórios (2027-2029)",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Unidade Local de Saúde do Alto Minho, EPE",
+   "preco_base": 36900.0,
+   "publicado": "2026-12-10",
+   "categorias": [],
+   "minho": true,
+   "objeto": "Aquisição de Teste Rápido para a pesquisa de Antigénio de Vírus Respiratórios (2027-2029)",
+   "prazo_propostas": "6 dias.",
+   "cpv": "33696000-5, Reagentes e meios de contraste",
    "classe": "C"
   },
   {
@@ -595,25 +650,6 @@
    "entidade": "Município de Vila Franca de Xira",
    "preco_base": null,
    "publicado": "Nov 18, 2026",
-   "prazo_propostas": null,
-   "procedimento": null,
-   "cpv": null,
-   "n_dr": null,
-   "categorias": [
-    "eletricidade"
-   ],
-   "minho": false,
-   "classe": "C"
-  },
-  {
-   "origem": "BidsFactory",
-   "url": "https://bidsfactory.com/en/tenders/lote-1-media-tensao-ted-471adcb08bd7c1de",
-   "titulo": "Lote 1 - Média Tensão",
-   "titulo_en": "Lot 1 - Medium Voltage",
-   "titulo_pt": "Lote 1 - Média Tensão",
-   "entidade": "Externato Dom Fuas Roupinho, Lda",
-   "preco_base": null,
-   "publicado": "Nov 11, 2026",
    "prazo_propostas": null,
    "procedimento": null,
    "cpv": null,
