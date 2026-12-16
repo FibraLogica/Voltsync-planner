@@ -1,7 +1,39 @@
 {
- "gerado_em": "2026-12-16T01:32",
- "n": 20,
+ "gerado_em": "2026-12-16T16:21",
+ "n": 27,
  "anuncios": [
+  {
+   "origem": "BASE",
+   "id": "462405",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462405",
+   "titulo": "Unidade de Serviços dos Sistemas de Informação e Comunicações (USSIC) - Universidade do Minho - Campus de Gualtar Código Postal: 4710-057 Braga",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Universidade do Minho",
+   "preco_base": 9980.09,
+   "publicado": "2026-12-15",
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": true,
+   "classe": "A"
+  },
+  {
+   "origem": "BASE",
+   "id": "461505",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461505",
+   "titulo": "Aquisição serviços para elaboração do projeto do parque de verdes da ilha de São Miguel",
+   "tipo_ato": "Anúncio de Alteração",
+   "procedimento": "Concurso público",
+   "entidade": "MUSAMI - Operações Municipais do Ambiente, EIM, SA",
+   "preco_base": 35000.0,
+   "publicado": "2026-12-16",
+   "categorias": [
+    "projeto"
+   ],
+   "minho": false,
+   "classe": "B"
+  },
   {
    "origem": "BidsFactory",
    "url": "https://bidsfactory.com/en/tenders/conc-limitado-por-previa-qualificacao-no01lf2026-a-ted-65fefe1c923df0fd",
@@ -156,6 +188,25 @@
   },
   {
    "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/2326000040-aquisicao-de-servicos-de-backup-para-fe-ted-0aaa30a55b63f55e",
+   "titulo": "2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029)",
+   "titulo_en": "2326000040 - Acquisition of backup services for Microsoft 365 tools (2027-2029)",
+   "titulo_pt": "2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029)",
+   "entidade": "Instituto de Informática, IP",
+   "preco_base": null,
+   "publicado": "Nov 27, 2026",
+   "prazo_propostas": null,
+   "procedimento": null,
+   "cpv": null,
+   "n_dr": null,
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "classe": "B"
+  },
+  {
+   "origem": "BidsFactory",
    "url": "https://bidsfactory.com/en/tenders/2026289-concurso-limitado-por-previa-qualificacao-base_gov_pt-0a18592c7c8dbacd",
    "titulo": "2026/289 - Concurso Limitado por Prévia Qualificação, com publicidade internacional, para a instituição de um Sistema de Aquisição Dinâmico para aquisição de licenciamento de software.",
    "titulo_en": "2026/289 - Restricted tender with prior qualification, with international advertising, for the establishment of a Dynamic Purchasing System for the acquisition of software licensing.",
@@ -172,6 +223,65 @@
    ],
    "minho": false,
    "classe": "B"
+  },
+  {
+   "origem": "BASE",
+   "id": "462427",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462427",
+   "titulo": "CONTRATAÇÃO DA LOCAÇÃO DE SISTEMAS DE VIDEOVIGILÂNCIA ELETRÓNICA (CCTV) PARA OS GRANDES EVENTOS MUNICIPAIS 2027-2029",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Município de Loulé",
+   "preco_base": 41000.0,
+   "publicado": "2026-12-16",
+   "categorias": [
+    "eletricidade",
+    "seguranca_incendio"
+   ],
+   "minho": false,
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "462424",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462424",
+   "titulo": "Medicamentos de Importação para a ULSAM, E.P.E. - 2027",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Unidade Local de Saúde do Alto Minho, EPE",
+   "preco_base": 119844.68,
+   "publicado": "2026-12-16",
+   "categorias": [],
+   "minho": true,
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "462423",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462423",
+   "titulo": "MCC - Aquisição de Dispositivos Médicos de Apoio a Cirurgias Robóticas (2027-2028)",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Unidade Local de Saúde do Alto Minho, EPE",
+   "preco_base": 172360.0,
+   "publicado": "2026-12-16",
+   "categorias": [],
+   "minho": true,
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "462422",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462422",
+   "titulo": "Medicamentos Extra CAPS e Outros Produtos Farmacêuticos - 2027",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Unidade Local de Saúde do Alto Minho, EPE",
+   "preco_base": 106798.25,
+   "publicado": "2026-12-16",
+   "categorias": [],
+   "minho": true,
+   "classe": "C"
   },
   {
    "origem": "BidsFactory",

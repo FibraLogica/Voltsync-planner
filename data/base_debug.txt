@@ -1,5 +1,8 @@
 title='Pesquisa'
-erro=Page.wait_for_selector: Timeout 60000ms exceeded.
-Call log:
-  - waiting for locator("table tbody tr") to be visible
-
+pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=159.0&query=tipocontrato%3D0%26desdedatapublicacao%3D13-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
+pagina 1 (DOM): 25 linhas; primeira pub=16-12-2026; ultima pub=15-12-2026
+exemplo=[{'origem': 'BASE', 'id': '462427', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462427', 'titulo': 'CONTRATAÇÃO DA LOCAÇÃO DE SISTEMAS DE VIDEOVIGILÂNCIA ELETRÓNICA (CCTV) PARA OS GRANDES EVENTOS MUNICIPAIS 2027-2029', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Município de Loulé', 'preco_base': 41000.0, 'publicado': '16-12-2026'}, {'origem': 'BASE', 'id': '462426', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462426', 'titulo': 'AT-STI - MANUTENÇÃO - IGNITION CONTRATO DE SUPORTE E LICENCIAMENTO (2027-2028)', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Infraestruturas de Portugal, SA', 'preco_base': 30000.0, 'publicado': '16-12-2026'}]
+form_base={'type': 'search_anuncios', 'version': '159.0', 'query': 'tipocontrato=0&desdedatapublicacao=13-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
+ajax status=200 inicio='\t\t\t\t\t{ "total": 256792, "items": [{"basePrice":"41.000,00 €","contractingProcedureType":"Concurso público","contractingEntity":"Município de Loulé","drPublicationDate":"16-12-2026","contractDesignation":"CONTRATAÇÃO DA LOCAÇÃO DE SISTEMAS DE VIDEOVIGILÂNCIA ELETRÓNICA (CCTV) PARA OS GRANDES EVENTOS MUNICIPAIS 2027-2029","proposalDeadline":"15-01-2027","id":462427,"type":"Anúncio de procedimento"},{"basePrice":"30.000,00 €","contractingProcedureType":"Concurso público","contractingEntity":"Infraestruturas de Portugal, SA","drPublicationDate":"16-12-2026","contractDesignation":"AT-STI - MANUTENÇ'
+pagina 1 (ajax): 20 linhas; ultima pub=15-12-2026
+pagina 2 (ajax): 0 linhas; ultima pub=None
