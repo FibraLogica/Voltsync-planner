@@ -1,7 +1,26 @@
 {
- "gerado_em": "2026-12-14T23:21",
- "n": 22,
+ "gerado_em": "2026-12-16T01:32",
+ "n": 20,
  "anuncios": [
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/conc-limitado-por-previa-qualificacao-no01lf2026-a-ted-65fefe1c923df0fd",
+   "titulo": "Conc. Limitado por Prévia Qualificação N.º01LF/2026-Aquisição de Licença de Utilização de Aplicação Informática EM Modelo SAAS, para Apoio à Gestão e Monitorização do Sistema de Abastecimento de Água",
+   "titulo_en": "Limited Tender by Prior Qualification N.º01LF/2026-Acquisition of Software Use License EM Model SAAS, for Support of Water Supply System Management and Monitoring",
+   "titulo_pt": "Conc. Limitado por Prévia Qualificação N.º01LF/2026-Aquisição de Licença de Utilização de Aplicação Informática EM Modelo SAAS, para Apoio à Gestão e Monitorização do Sistema de Abastecimento de Água",
+   "entidade": "Serviços Municipalizados de Água e Saneamento de Sintra",
+   "preco_base": null,
+   "publicado": "Dec 15, 2026",
+   "prazo_propostas": null,
+   "procedimento": null,
+   "cpv": null,
+   "n_dr": null,
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "classe": "B"
+  },
   {
    "origem": "BidsFactory",
    "url": "https://bidsfactory.com/en/tenders/aquisicao-de-software-uipath-para-implementacao-de-ted-d099b5900e01342d",
@@ -137,25 +156,6 @@
   },
   {
    "origem": "BidsFactory",
-   "url": "https://bidsfactory.com/en/tenders/2326000040-aquisicao-de-servicos-de-backup-para-fe-ted-0aaa30a55b63f55e",
-   "titulo": "2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029)",
-   "titulo_en": "2326000040 - Acquisition of backup services for Microsoft 365 tools (2027-2029)",
-   "titulo_pt": "2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029)",
-   "entidade": "Instituto de Informática, IP",
-   "preco_base": null,
-   "publicado": "Nov 27, 2026",
-   "prazo_propostas": null,
-   "procedimento": null,
-   "cpv": null,
-   "n_dr": null,
-   "categorias": [
-    "software_ti"
-   ],
-   "minho": false,
-   "classe": "B"
-  },
-  {
-   "origem": "BidsFactory",
    "url": "https://bidsfactory.com/en/tenders/2026289-concurso-limitado-por-previa-qualificacao-base_gov_pt-0a18592c7c8dbacd",
    "titulo": "2026/289 - Concurso Limitado por Prévia Qualificação, com publicidade internacional, para a instituição de um Sistema de Aquisição Dinâmico para aquisição de licenciamento de software.",
    "titulo_en": "2026/289 - Restricted tender with prior qualification, with international advertising, for the establishment of a Dynamic Purchasing System for the acquisition of software licensing.",
@@ -172,74 +172,6 @@
    ],
    "minho": false,
    "classe": "B"
-  },
-  {
-   "origem": "BASE",
-   "id": "462266",
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462266",
-   "titulo": "ABS/2026/50 - Fornecimento e instalação de duas UPS para equipamentos de cena da Sala Suggia e Sala 2 da Casa da Música",
-   "tipo_ato": "Anúncio de procedimento",
-   "procedimento": "Concurso público",
-   "entidade": "Fundação Casa da Música",
-   "preco_base": 37500.0,
-   "publicado": "2026-12-14",
-   "categorias": [
-    "eletricidade"
-   ],
-   "minho": false,
-   "objeto": "ABS/2026/50 - Fornecimento e instalação de duas UPS para equipamentos de cena da Sala Suggia e Sala 2 da Casa da Música",
-   "prazo_propostas": "32 dias.",
-   "cpv": "31154000-0, Fontes de alimentação ininterruptas",
-   "classe": "C"
-  },
-  {
-   "origem": "BASE",
-   "id": "462265",
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462265",
-   "titulo": "ABS/2026/52 - Fornecimento e instalação de sistema de videovigilância na Casa da Música",
-   "tipo_ato": "Anúncio de procedimento",
-   "procedimento": "Concurso público",
-   "entidade": "Fundação Casa da Música",
-   "preco_base": 80000.0,
-   "publicado": "2026-12-14",
-   "categorias": [
-    "eletricidade",
-    "seguranca_incendio"
-   ],
-   "minho": false,
-   "classe": "C"
-  },
-  {
-   "origem": "BASE",
-   "id": "462257",
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462257",
-   "titulo": "CAMPUS DO PRAGAL - EDFIFÍCIO 6 - INSTALAÇÃO DE SISTEMA DE EXTINÇÃO DE INCÊNDIOS",
-   "tipo_ato": "Anúncio de procedimento",
-   "procedimento": "Concurso público",
-   "entidade": "Infraestruturas de Portugal, SA",
-   "preco_base": 75000.0,
-   "publicado": "2026-12-14",
-   "categorias": [
-    "seguranca_incendio"
-   ],
-   "minho": false,
-   "classe": "C"
-  },
-  {
-   "origem": "BASE",
-   "id": "462245",
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462245",
-   "titulo": "Proc. 95/DPIE/2026 - Aquisição e renovação de subscrições de diverso licenciamento de software para a GNR e para a PSP, no âmbito do DLPIEFSS",
-   "tipo_ato": "Anúncio de procedimento",
-   "procedimento": "Concurso público",
-   "entidade": "Secretaria-Geral do Ministério da Administração Interna",
-   "preco_base": 1998994.58,
-   "publicado": "2026-12-14",
-   "categorias": [
-    "software_ti"
-   ],
-   "minho": false,
-   "classe": "C"
   },
   {
    "origem": "BidsFactory",
@@ -400,6 +332,44 @@
    "n_dr": null,
    "categorias": [
     "fotovoltaico"
+   ],
+   "minho": false,
+   "classe": "C"
+  },
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/06sqf2016-beneficiacao-de-transformadores-de-poten-base_gov_pt-670ea8ce311fee89",
+   "titulo": "06/SQF/2016 » Beneficiação de Transformadores de Potência e Reatâncias de Neutro da E-REDES – Distribuição de Eletricidade, S.A.",
+   "titulo_en": "06/SQF/2016 » Refurbishment of Power Transformers and Neutral Reactors of E-REDES – Electricity Distribution, S.A.",
+   "titulo_pt": "06/SQF/2016 » Beneficiação de Transformadores de Potência e Reatâncias de Neutro da E-REDES – Distribuição de Eletricidade, S.A.",
+   "entidade": "E-Redes - Distribuição de Eletricidade SA",
+   "preco_base": 0.0,
+   "publicado": "Feb 4, 2026",
+   "prazo_propostas": null,
+   "procedimento": "Establishment of a qualification system",
+   "cpv": "50532200-5",
+   "n_dr": "2624/2026",
+   "categorias": [
+    "eletricidade"
+   ],
+   "minho": false,
+   "classe": "C"
+  },
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/01sqf2022-sistema-de-qualificacao-de-fornecedores-base_gov_pt-adb346effe7cf619",
+   "titulo": "01/SQF/2022 » Sistema de Qualificação de Fornecedores por tipologia de Obras e Serviços na rede de distribuição da E-REDES – Distribuição de Eletricidade, S.A.",
+   "titulo_en": "01/SQF/2022 » Supplier Qualification System by type of Works and Services in the distribution network of E-REDES – Electricity Distribution, S.A.",
+   "titulo_pt": "01/SQF/2022 » Sistema de Qualificação de Fornecedores por tipologia de Obras e Serviços na rede de distribuição da E-REDES – Distribuição de Eletricidade, S.A.",
+   "entidade": "E-Redes - Distribuição de Eletricidade SA",
+   "preco_base": 0.0,
+   "publicado": "Jan 30, 2026",
+   "prazo_propostas": null,
+   "procedimento": "Establishment of a qualification system",
+   "cpv": "45231400-9",
+   "n_dr": "2159/2026",
+   "categorias": [
+    "eletricidade"
    ],
    "minho": false,
    "classe": "C"
