@@ -1,5 +1,5 @@
 1) Portal BASE via browser…
-   25 linhas
-   6 relevantes (perfil ou Minho)
+   340 linhas
+   51 relevantes (perfil ou Minho)
 2) BidsFactory (recurso)…
-OK: 27 candidatos.
+OK: 68 candidatos.
