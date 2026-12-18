@@ -1,12 +1,11 @@
-# Radar VoltSync — anúncios abertos (2026-12-17)
+# Radar VoltSync — anúncios abertos (2026-12-18)
 
-Fontes: BASE via browser (340 anúncios lidos desde 2026-12-14), BidsFactory. Candidatos: 68.
+Fontes: BASE via browser (360 anúncios lidos desde 2026-12-15), BidsFactory. Candidatos: 74.
 
 | Classe | Entidade | Objeto | Preço base (€) | Prazo propostas | Procedimento | CPV | N.º DR | Link |
 |---|---|---|---|---|---|---|---|---|
 | A | Universidade do Minho | Unidade de Serviços dos Sistemas de Informação e Comunicações (USSIC) - Universidade do Minho - Campus de Gualtar Código | 9 980 | 2026-12-21 | Concurso público | 72261000-2 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462405 |
 | A | AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM | Empreitada de reforço da instalação elétrica para 400 kVA na sede da AGERE em Braga | 160 000 | 2026-12-29 | Concurso público | 45315300-1 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462305 |
-| A | Serviços de Ação Social da Universidade do Minho | CP 048/2026 - aquisição e instalação de sistema de videovigilância e prestação de serviços de assistência técnica e manu | 154 636 | 2027-01-02 | Concurso público | 35120000-1 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=460818 |
 | A | Águas do Norte, SA | PRC_0332/2026_TII- Aquisição, implementação e substituição tecnológica da infraestrutura de Datacenter e Disaster Recove | 1 956 000 | 2027-01-14 | Concurso público | 48822000-6 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462506 |
 | B | Serviços Municipalizados de Água e Saneamento de Sintra | Conc. Limitado por Prévia Qualificação N.º01LF/2026-Aquisição de Licença de Utilização de Aplicação Informática EM Model | 214 920 | - | Concurso limitado por prévia qualificação | 48100000-9 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462392 |
 | B | Águas do Tejo Atlântico, SA | Aquisição de Serviços de Cibersegurança 24/7 E Sistema NDR | 198 000 | 2026-12-16 | Concurso público | 72263000-6 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462382 |
@@ -14,14 +13,14 @@ Fontes: BASE via browser (340 anúncios lidos desde 2026-12-14), BidsFactory. Ca
 | B | MUSAMI - Operações Municipais do Ambiente, EIM, SA | Aquisição serviços para elaboração do projeto do parque de verdes da ilha de São Miguel | 35 000 | 2026-12-21 | Concurso público | 71242000-6 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461505 |
 | B | Agência para o Desenvolvimento e Coesão, IP | Aquisição de licenças do software IDEA, incluindo serviços de suporte técnico e manutenção | 37 899 | 2026-12-21 | Concurso público | 72268000-1 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462327 |
 | B | Agência para o Desenvolvimento e Coesão, IP | Aquisição de licenças software para proteção do serviço de diretório e serviços conexos | 77 980 | 2026-12-21 | Concurso público | 48000000-8 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462326 |
-| B | Unidade Local de Saúde do Tâmega e Sousa, EPE | Aquisição de material para cirurgia endoscópica biportal da coluna | 214 800 | 2026-12-23 | Concurso público | 33180000-5 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462213 |
-| B | Município de Lisboa | Aquisição de serviços especializados de integração tecnológica, interoperabilidade e apoio à transformação digital da ár | 150 000 | 2026-12-24 | Concurso público | 72500000-0 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461629 |
-| B | Instituto Português de Oncologia do Porto Francisco Gentil, EPE | Manutenção Preventiva e Corretiva a Painéis Fotovoltaicos durante o ano de 2027 | 21 000 | 2027-01-04 | Concurso público | 71356200-0 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462443 |
-| B | Penafiel Verde, EM | AQUISIÇÃO DE CONTADORES DE ÁGUA INTELIGENTES, MÓDULOS DE COMUNICAÇÃO E SOFTWARE DE GESTÃO DE DADOS – 2ª FASE | ? | 2027-01-12 | Concurso público | 38421100-3 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461298 |
-| B | Secretaria-Geral do MAI | Aquisição de serviços para a manutenção corretiva e evolutiva do sistema/portais SIGAAE, Portal euEleitor e Portal do El | 182 952 | 2027-01-13 | Concurso público | 72210000-0 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462512 |
-| B | Município do Porto | Instalação de dois servidores otimizados para cargas de trabalho de Inteligência Artificial. | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/instalacao-de-dois-servidores-otimizados-para-carg-ted-3436fadefb01f517 |
-| B | Secretaria-Geral do Ministério da Administração Interna | Aquisição de serviços para a manutenção corretiva e evolutiva do sistema/portais SIGAAE, Portal euEleitor e Portal do El | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/aquisicao-de-servicos-para-a-manutencao-corretiva-ted-5f0226a4ff196b59 |
-| B | Imprensa Nacional-Casa da Moeda, SA | Aquisição de Software UiPath para implementação de RPA e Agentic Automation, ou equivalente | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/aquisicao-de-software-uipath-para-implementacao-de-ted-d099b5900e01342d |
+| B | Autoridade Tributária e Aduaneira | 60/CP/AT/2026 - Aquisição da renovação de licenciamento do software Veritas Enterprise Vault | 139 500 | 2026-12-23 | Concurso público | 48900000-7 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462563 |
+| B | Comissão de Coordenação e Desenvolvimento Regional do Norte, IP | Aquisição de extensão de garantia e suporte e subscrições da solução de cibersegurança de perímetro da CCDR NORTE, I.P. | 138 114 | 2026-12-26 | Concurso público | 50312000-5 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462581 |
+| B | IPO Porto FG, EPE | Manutenção Preventiva e Corretiva a Painéis Fotovoltaicos durante o ano de 2027 | 21 000 | 2027-01-04 | Concurso público | 71356200-0 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462443 |
+| B | Secretaria-Geral do Ministério da Administração Interna | Aquisição de serviços para a manutenção corretiva e evolutiva do sistema/portais SIGAAE, Portal euEleitor e Portal do El | 182 952 | 2027-01-13 | Concurso público | 72210000-0 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462512 |
+| B | IPO Porto FG, EPE | Contrato de Assistência Técnica a AVAC, Sistemas Solar Térmico, Frio e Caldeiras para o ano de 2027 | 295 000 | 2027-01-18 | Concurso público | 71356200-0 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462639 |
+| B | Casa Pia de Lisboa, IP | 2526000469 Prestação de serviços de avaliação do estado de cibersegurança com pentest e RGPD da Casa Pia de Lisboa, I.P | 55 000 | 7 dias. | Concurso público | 72500000-0 |  | https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462651 |
+| B | ? | Acquisition of services for the corrective and evolutionary maintenance of the SIGAAE system/portals, euEleitor Portal a | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/aquisicao-de-servicos-para-a-manutencao-corretiva-ted-5f0226a4ff196b59 |
+| B | ? | 2026_093CP - Subscription of MICROSOFT COPILOT software licenses for the AdP Group | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/2026_093cp-subscricao-de-licencas-de-software-micr-ted-2ca1f8b770a4b5a3 |
 | B | Edia - Empresa de Desenvolvimento e Infra-Estruturas do Alqueva, SA | Desenvolvimento e Implementação do “Sistema de Informação dos Recursos Hídricos do Empreendimento de Fins Múltiplos de A | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/desenvolvimento-e-implementacao-do-sistema-de-info-ted-83f6520b041dadb4 |
 | B | Universidade de Coimbra | Servidor para Inteligência Artifical (IA) | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/servidor-para-inteligencia-artifical-ia-ted-82a5a3b1c0180324 |
 | B | Assembleia da República | Fornecimento de Switches para bastidores de comunicações e respetivos serviços conexos para a Assembleia da República | ? | ? | ? | ? |  | https://bidsfactory.com/en/tenders/fornecimento-de-switches-para-bastidores-de-comuni-ted-e7a23a742a01b589 |
@@ -29,33 +28,33 @@ Fontes: BASE via browser (340 anúncios lidos desde 2026-12-14), BidsFactory. Ca
 
 ## Fora de perfil / só subempreitada (C)
 
-- Esposende 2000 - Actividades Desportivas e Recreativas, EM - Sociedade Unipessoal, Lda — Concurso Público n.º 3/2026 (CP/3/2026/EM) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462548
 - Unidade Local de Saúde de Barcelos/Esposende, EPE — Concurso Público n.º 18006226 – Aquisição de Serviços Médicos  Externos de Oftalmologia Pediátrica p — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462324
-- Município de Caminha — 167/2026_CP  AQUISIÇÃO E GESTÃO DE MATÉRIAS-PRIMAS PARA OS REFEITÓRIOS DO AGRUPAMENTO DE ESCOLAS DO — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462291
 - Serviços Partilhados do Ministério da Saúde, EPE — (DAG) Aquisição de serviços de desenvolvimento de novas funcionalidades no Portal Licenciamento+, do — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=452223
 - Serviços Partilhados do Ministério da Saúde, EPE — (DAG) Aquisição de serviços de desenvolvimento do novo website do INFARMED, I.P. (PRR) (20260267) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=452221
 - Serviços Partilhados do Ministério da Saúde, EPE — (DAG) Aquisição de serviços de desenvolvimento de novas funcionalidades no Portal Inspeção+, do INFA — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=452220
 - MARB - Mercado Abastecedor da Região de Braga, SA — Aquisição de Apólices de Seguro — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462468
 - Unidade Local de Saúde do Alto Minho, EPE — MCC - Aquisição de Dispositivos Médicos de Apoio a Cirurgias Robóticas (2027-2028) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462423
-- Município de Vizela — Aquisição de serviços de aluguer de sistemas de som, luz e led’s para a realização de atividades cul — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462295
-- Agrupamento de Escolas de Monserrate, Viana do Castelo — AEM 08/2027 - PRODUTOS ULTRACONGELADOS — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462290
+- Município de Melgaço — Concurso Público para Prestação de Serviços de Seguros — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462549
 - Município de Amares — AQUISIÇÃO DE SERVIÇOS DE HIGIENIZAÇÃO E LIMPEZA DE VÁRIOS EDIFÍCIOS E EQUIPAMENTOS AFETOS AO MUNICÍP — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462454
+- Faz Cultura - Empresa Municipal de Cultura de Braga, EM — Aquisição de serviços de vigilância humana noturna e para eventos no gnration para o ano de 2027 — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462591
 - Unidade Local de Saúde do Alto Minho, EPE — Medicamentos de Importação para a ULSAM, E.P.E. - 2027 — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462424
 - Unidade Local de Saúde do Alto Minho, EPE — Medicamentos Extra CAPS e Outros Produtos  Farmacêuticos - 2027 — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462422
 - Unidade Local de Saúde do Alto Minho, EPE — Aquisição de Reagentes -Determinação de Hemoglobina  Glicosilada e Frações de Hemoglobina, com coloc — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462376
+- Esposende 2000 - Actividades Desportivas e Recreativas, EM - Sociedade Unipessoal, Lda — Concurso Público n.º 3/2026 (CP/3/2026/EM) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462548
 - Universidade do Minho — Aquisição de licenciamento para duas máquinas virtuais Web Application Firewall (WAF) Fortiweb, incl — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462377
 - Município de Braga — CP/40/26- aquisição de serviços de maquinaria com manobrador em regime contínuo, para ações de preve — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462325
 - EPAL - Empresa Portuguesa das Águas Livres, SA — Aquisição de equipamento e material elétrico para a EPAL, por lotes — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=458733
 - AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM — Leasing financeiro para aquisição de posto de carregamento rápido DC 240 kW para camiões — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462304
 - Águas do Norte, SA — PRC_0371/2026_DAF - Aquisição de serviços postais e de entrega de encomendas para a Águas do Norte,  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462503
+- Unidade Local de Saúde de Barcelos/Esposende, EPE — Aquisição de Dispositivos Médicos para Cirurgia Endoscópica e Cirurgia Geral — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462574
 - Instituto dos Registos e do Notariado, IP — Empreitada para execução das obras de remodelação das atuais instalações da Conservatória do Registo — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462452
 - Município da Amadora — Serviços de manutenção preventiva e corretiva de sistemas de segurança e videovigilância nas instala — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462394
 - AGERE- Empresa de Águas Efluentes e Resíduos de Braga, EM — Fornecimento contínuo de pneus novos e recauchutados e serviços de montagem e assistência técnica pa — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462308
-- INCM-IMPRENSA NACIONAL- CASA DA MOEDA,SA. — Aquisição de Software UiPath para implementação de RPA e Agentic Automation, ou equivalente — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462307
-- Infraestruturas de Portugal, SA — CAMPUS DO PRAGAL - EDFIFÍCIO 6 - INSTALAÇÃO DE SISTEMA DE EXTINÇÃO DE INCÊNDIOS — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462257
-- Secretaria-Geral do MAI — Proc. 95/DPIE/2026 - Aquisição e renovação de subscrições de diverso licenciamento de software para  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462245
+- Imprensa Nacional-Casa da Moeda, SA — Aquisição de Software UiPath para implementação de RPA e Agentic Automation, ou equivalente — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462307
+- Secretaria-Geral do Ministério da Administração Interna — Proc. 95/DPIE/2026 - Aquisição e renovação de subscrições de diverso licenciamento de software para  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462245
+- AEBraga - Associação Empresarial de Braga — Aquisição de Serviços Especializados para Execução da Operação "AEBost" — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462603
 - Município do Seixal — Aquisição de serviços de computação e suporte à infraestrutura de DATA CENTER, com publicação no JOU — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462498
+- Direção-Geral do Tribunal de Contas — Aquisição de serviços de manutenção do Sistema de Aquecimento, Ventilação e Ar Condicionado, Sistema — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462636
+- Município do Porto — Instalação de dois servidores otimizados para cargas de trabalho de Inteligência Artificial. — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462602
+- Águas do Norte, SA — PRC_0392/2026_DEX - Aquisição de serviços de limpeza e desobstrução com viatura hidroaspiradora para — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462522
 - Águas do Norte, SA — PRC_0291/2026_GAE-EB1399 - Empreitada de Execução de ramais de AA e de AR nos sistemas de águas da r — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462362
-- Infraestruturas de Portugal, SA — RSE-LICENCIAMENTO E ATUALIZAÇÕES SOFTWARE (2026) — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462500
-- Município de Loulé — CONTRATAÇÃO DA LOCAÇÃO DE SISTEMAS DE VIDEOVIGILÂNCIA ELETRÓNICA (CCTV) PARA OS GRANDES EVENTOS MUNI — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462427
-- Fundação Casa da Música — ABS/2026/50 - Fornecimento e instalação de duas UPS para equipamentos de cena da Sala Suggia e Sala  — https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462266

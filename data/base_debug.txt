@@ -1,23 +1,24 @@
 title='Pesquisa'
-pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=159.0&query=tipocontrato%3D0%26desdedatapublicacao%3D14-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
-pagina 1 (DOM): 25 linhas; primeira pub=17-12-2026; ultima pub=17-12-2026
-exemplo=[{'origem': 'BASE', 'id': '462552', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462552', 'titulo': 'Aquisição de reagentes para electroforese de proteínas, Faro 2027-2029', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Unidade Local de Saúde do Algarve, EPE', 'preco_base': 42000.0, 'publicado': '17-12-2026'}, {'origem': 'BASE', 'id': '462551', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462551', 'titulo': 'Aquisição de Fios Guia - Neurorradiologia', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Unidade Local de Saúde do Algarve, EPE', 'preco_base': 196940.4, 'publicado': '17-12-2026'}]
-form_base={'type': 'search_anuncios', 'version': '159.0', 'query': 'tipocontrato=0&desdedatapublicacao=14-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
-ajax status=200 inicio='\t\t\t\t\t{ "total": 256891, "items": [{"contractingEntity":"Unidade Local de Saúde do Algarve, EPE","contractDesignation":"Aquisição de reagentes para electroforese de proteínas, Faro 2027-2029","basePrice":"42.000,00 €","drPublicationDate":"17-12-2026","contractingProcedureType":"Concurso público","proposalDeadline":"28-12-2026","id":462552,"type":"Anúncio de procedimento"},{"contractingEntity":"Unidade Local de Saúde do Algarve, EPE","contractDesignation":"Aquisição de Fios Guia - Neurorradiologia","basePrice":"196.940,40 €","drPublicationDate":"17-12-2026","contractingProcedureType":"Concurso p'
-pagina 1 (ajax): 20 linhas; ultima pub=17-12-2026
-pagina 2 (ajax): 20 linhas; ultima pub=17-12-2026
+pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=144.0&query=tipocontrato%3D0%26desdedatapublicacao%3D15-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
+pagina 1 (DOM): 25 linhas; primeira pub=18-12-2026; ultima pub=18-12-2026
+exemplo=[{'origem': 'BASE', 'id': '462666', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462666', 'titulo': 'Reconstrução de muros de suporte: Lote 1 - "Rua das Cruzinhas- Freguesia de Aião - (Reconstrução de muro)" Lote 2 - "Rua de Martim Anes - UF de Margaride, Várzea, Lagares, Varziela e Moure (Reconstruç...', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Câmara Municipal de Felgueiras', 'preco_base': 225243.56, 'publicado': '18-12-2026'}, {'origem': 'BASE', 'id': '462665', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462665', 'titulo': 'Concurso Público nº 1163/2026: Aquisição de 2 (dois) Ecocardiógrafos para o Serviço de Cardiologia da ULSSA', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Unidade Local de Saúde de Santo António, EPE', 'preco_base': 100389.05, 'publicado': '18-12-2026'}]
+form_base={'type': 'search_anuncios', 'version': '144.0', 'query': 'tipocontrato=0&desdedatapublicacao=15-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
+ajax status=200 inicio='\t\t\t\t\t{ "total": 256992, "items": [{"contractingProcedureType":"Concurso público","drPublicationDate":"18-12-2026","contractDesignation":"Reconstrução de muros de suporte: Lote 1 - \\"Rua das Cruzinhas- Freguesia de Aião - (Reconstrução de muro)\\" Lote 2 - \\"Rua de Martim Anes - UF de Margaride, Várzea, Lagares, Varziela e Moure (Reconstruç...","basePrice":"225.243,56 €","proposalDeadline":"08-01-2027","contractingEntity":"Câmara Municipal de Felgueiras","id":462666,"type":"Anúncio de procedimento"},{"contractingProcedureType":"Concurso público","drPublicationDate":"18-12-2026","contractDesignat'
+pagina 1 (ajax): 20 linhas; ultima pub=18-12-2026
+pagina 2 (ajax): 20 linhas; ultima pub=18-12-2026
 pagina 3 (ajax): 20 linhas; ultima pub=17-12-2026
 pagina 4 (ajax): 20 linhas; ultima pub=17-12-2026
-pagina 5 (ajax): 20 linhas; ultima pub=16-12-2026
-pagina 6 (ajax): 20 linhas; ultima pub=16-12-2026
-pagina 7 (ajax): 20 linhas; ultima pub=15-12-2026
-pagina 8 (ajax): 20 linhas; ultima pub=15-12-2026
-pagina 9 (ajax): 20 linhas; ultima pub=15-12-2026
-pagina 10 (ajax): 20 linhas; ultima pub=15-12-2026
-pagina 11 (ajax): 20 linhas; ultima pub=15-12-2026
-pagina 12 (ajax): 20 linhas; ultima pub=14-12-2026
-pagina 13 (ajax): 20 linhas; ultima pub=14-12-2026
-pagina 14 (ajax): 20 linhas; ultima pub=14-12-2026
-pagina 15 (ajax): 20 linhas; ultima pub=14-12-2026
-pagina 16 (ajax): 20 linhas; ultima pub=14-12-2026
-pagina 17 (ajax): 20 linhas; ultima pub=11-12-2026
+pagina 5 (ajax): 20 linhas; ultima pub=17-12-2026
+pagina 6 (ajax): 20 linhas; ultima pub=17-12-2026
+pagina 7 (ajax): 20 linhas; ultima pub=17-12-2026
+pagina 8 (ajax): 20 linhas; ultima pub=17-12-2026
+pagina 9 (ajax): 20 linhas; ultima pub=17-12-2026
+pagina 10 (ajax): 20 linhas; ultima pub=16-12-2026
+pagina 11 (ajax): 20 linhas; ultima pub=16-12-2026
+pagina 12 (ajax): 20 linhas; ultima pub=16-12-2026
+pagina 13 (ajax): 20 linhas; ultima pub=15-12-2026
+pagina 14 (ajax): 20 linhas; ultima pub=15-12-2026
+pagina 15 (ajax): 20 linhas; ultima pub=15-12-2026
+pagina 16 (ajax): 20 linhas; ultima pub=15-12-2026
+pagina 17 (ajax): 20 linhas; ultima pub=15-12-2026
+pagina 18 (ajax): 20 linhas; ultima pub=14-12-2026
