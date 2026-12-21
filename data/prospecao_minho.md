@@ -1,5 +1,5 @@
 # Prospeção comercial — quem contrata por convite no Minho (últimos 18 meses)
-Gerado em 2026-12-14 a partir do Portal BASE. 0 entidades com pelo menos 1 ajuste direto / consulta prévia nas categorias VoltSync.
+Gerado em 2026-12-21 a partir do Portal BASE. 0 entidades com pelo menos 1 ajuste direto / consulta prévia nas categorias VoltSync.
 
 Prioridade = contratos por convite × peso da categoria (obra elétrica > projeto > software) × atividade recente × abertura (penaliza quem dá >60 % a um só fornecedor).
 
