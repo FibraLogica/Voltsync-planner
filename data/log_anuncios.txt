@@ -1,13 +1,6 @@
 1) Portal BASE via browser…
-  BASE via browser falhou: Page.wait_for_selector: Timeout 60000ms exceeded.
-Call log:
-  - waiting for locator("table tbody tr") to be visible
-
-   0 linhas
-   0 relevantes (perfil ou Minho)
+   140 linhas
+   23 relevantes (perfil ou Minho)
 2) BidsFactory (recurso)…
-  bidsfactory https://bidsfactory.com/en/tenders/sector/construction/country/pt?page=2: 429 Client Error: Too Many Requests for url: https://bidsfactory.com/en/tenders/sector/construction/country/pt?page=2
-  bidsfactory https://bidsfactory.com/en/tenders/sector/energy/country/pt: 429 Client Error: Too Many Requests for url: https://bidsfactory.com/en/tenders/sector/energy/country/pt
   bidsfactory https://bidsfactory.com/en/tenders/sector/ict/country/pt?page=2: 429 Client Error: Too Many Requests for url: https://bidsfactory.com/en/tenders/sector/ict/country/pt?page=2
-  bidsfactory https://bidsfactory.com/en/tenders/source/base_gov_pt: 429 Client Error: Too Many Requests for url: https://bidsfactory.com/en/tenders/source/base_gov_pt
-OK: 10 candidatos.
+OK: 40 candidatos.
