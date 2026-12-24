@@ -1,20 +1,22 @@
 title='Pesquisa'
-pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=154.0&query=tipocontrato%3D0%26desdedatapublicacao%3D20-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
+pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=140.0&query=tipocontrato%3D0%26desdedatapublicacao%3D21-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
 pagina 1 (DOM): 25 linhas; primeira pub=23-12-2026; ultima pub=23-12-2026
-exemplo=[{'origem': 'BASE', 'id': '462996', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462996', 'titulo': 'Cedência de espaços municipais para instalação de painéis fotovoltaicos', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Disponibilização de bens móveis', 'entidade': 'Município de São João da Madeira', 'preco_base': 656731.59, 'publicado': '23-12-2026'}, {'origem': 'BASE', 'id': '462994', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462994', 'titulo': 'EMPREITADA DE REFORÇO DO SISTEMA DE ABASTECIMENTO DE ÁGUA DA MADALENA - S1 - FREGUESIA DAS BANDEIRAS', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Município da Madalena', 'preco_base': 2200000.0, 'publicado': '23-12-2026'}]
-form_base={'type': 'search_anuncios', 'version': '154.0', 'query': 'tipocontrato=0&desdedatapublicacao=20-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
-ajax status=200 inicio='\t\t\t\t\t{ "total": 257255, "items": [{"contractingProcedureType":"Disponibilização de bens móveis","drPublicationDate":"23-12-2026","contractDesignation":"Cedência de espaços municipais para instalação de painéis fotovoltaicos ","basePrice":"656.731,59 €","proposalDeadline":"07-01-2027","contractingEntity":"Município de São João da Madeira","id":462996,"type":"Anúncio de procedimento"},{"contractingProcedureType":"Concurso público","drPublicationDate":"23-12-2026","contractDesignation":"EMPREITADA DE REFORÇO DO SISTEMA DE ABASTECIMENTO DE ÁGUA DA MADALENA - S1 - FREGUESIA DAS BANDEIRAS","basePric'
+exemplo=[{'origem': 'BASE', 'id': '463050', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463050', 'titulo': 'AQUISIÇÃO ELETROCATETER, BAINHAS STANDARD P IMPLANTACAO PACING HISIANO, COLA CIRURGICA E OUTROS', 'tipo_ato': 'Anúncio de concurso urgente', 'procedimento': 'Concurso público', 'entidade': 'Unidade Local de Saúde de São José, E. P. E.', 'preco_base': 144507.38, 'publicado': '23-12-2026'}, {'origem': 'BASE', 'id': '463049', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463049', 'titulo': 'PROCEDIMENTO DE CONCURSO PÚBLICO URGENTE PARA AQUISIÇÃO DE SISTEMA DE EXTRAÇÃO DE VASOS SANGUINEOS POR VIA ENDOSCOPICA, DISPOSITIVOS DE ASPIRAÇÃO E OUTROS DISPOSITIVOS MEDICOS À ULSS JOSE PARA 2026', 'tipo_ato': 'Anúncio de concurso urgente', 'procedimento': 'Concurso público', 'entidade': 'Unidade Local de Saúde de São José, E. P. E.', 'preco_base': 109720.0, 'publicado': '23-12-2026'}]
+form_base={'type': 'search_anuncios', 'version': '140.0', 'query': 'tipocontrato=0&desdedatapublicacao=21-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
+ajax status=200 inicio='\t\t\t\t\t{ "total": 257293, "items": [{"contractingProcedureType":"Concurso público","drPublicationDate":"23-12-2026","contractDesignation":"AQUISIÇÃO ELETROCATETER, BAINHAS STANDARD P IMPLANTACAO PACING HISIANO, COLA CIRURGICA E OUTROS","basePrice":"144.507,38 €","proposalDeadline":"28-12-2026","contractingEntity":"Unidade Local de Saúde de São José, E. P. E.","id":463050,"type":"Anúncio de concurso urgente"},{"contractingProcedureType":"Concurso público","drPublicationDate":"23-12-2026","contractDesignation":"PROCEDIMENTO DE CONCURSO PÚBLICO URGENTE PARA AQUISIÇÃO DE SISTEMA DE EXTRAÇÃO DE VASOS'
 pagina 1 (ajax): 20 linhas; ultima pub=23-12-2026
 pagina 2 (ajax): 20 linhas; ultima pub=23-12-2026
-pagina 3 (ajax): 20 linhas; ultima pub=22-12-2026
-pagina 4 (ajax): 20 linhas; ultima pub=22-12-2026
+pagina 3 (ajax): 20 linhas; ultima pub=23-12-2026
+pagina 4 (ajax): 20 linhas; ultima pub=23-12-2026
 pagina 5 (ajax): 20 linhas; ultima pub=22-12-2026
 pagina 6 (ajax): 20 linhas; ultima pub=22-12-2026
-pagina 7 (ajax): 20 linhas; ultima pub=21-12-2026
-pagina 8 (ajax): 20 linhas; ultima pub=21-12-2026
-pagina 9 (ajax): 20 linhas; ultima pub=21-12-2026
+pagina 7 (ajax): 20 linhas; ultima pub=22-12-2026
+pagina 8 (ajax): 20 linhas; ultima pub=22-12-2026
+pagina 9 (ajax): 20 linhas; ultima pub=22-12-2026
 pagina 10 (ajax): 20 linhas; ultima pub=21-12-2026
 pagina 11 (ajax): 20 linhas; ultima pub=21-12-2026
 pagina 12 (ajax): 20 linhas; ultima pub=21-12-2026
 pagina 13 (ajax): 20 linhas; ultima pub=21-12-2026
-pagina 14 (ajax): 20 linhas; ultima pub=18-12-2026
+pagina 14 (ajax): 20 linhas; ultima pub=21-12-2026
+pagina 15 (ajax): 20 linhas; ultima pub=21-12-2026
+pagina 16 (ajax): 20 linhas; ultima pub=18-12-2026
