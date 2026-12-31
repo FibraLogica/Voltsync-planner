@@ -1,26 +1,45 @@
 {
- "gerado_em": "2026-12-30T13:12",
- "n": 52,
+ "gerado_em": "2026-12-31T13:32",
+ "n": 59,
  "anuncios": [
   {
    "origem": "BASE",
    "id": "463142",
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463142",
    "titulo": "Aquisição de serviços de vigilância e segurança humana para o Data Center de Azurém (Guimarães)",
-   "tipo_ato": "Anúncio de procedimento",
+   "tipo_ato": "Anúncio de Alteração",
    "procedimento": "Concurso público",
    "entidade": "Fundação para a Ciência e a Tecnologia, IP",
    "preco_base": 140000.0,
-   "publicado": "2026-12-28",
+   "publicado": "2026-12-30",
    "n_dr": null,
    "cpv": "79710000-4, Serviços de segurança",
-   "prazo_propostas": "2027-01-04",
+   "prazo_propostas": "2027-01-11",
    "categorias": [
     "software_ti"
    ],
    "minho": true,
    "objeto": "Aquisição de serviços de vigilância e segurança humana para o Data Center de Azurém (Guimarães)",
    "classe": "A"
+  },
+  {
+   "origem": "BASE",
+   "id": "463318",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463318",
+   "titulo": "Aquisição de um Plano de Saúde para cidadãos maiores inscritos na base de dados do recenseamento eleitoral do concelho de Óbidos e cidadãos nacionais menores residentes no concelho de Óbidos  2027",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Município de Óbidos",
+   "preco_base": 206380.71,
+   "publicado": "2026-12-30",
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "objeto": "Aquisição de um Plano de Saúde para cidadãos maiores inscritos na base de dados do recenseamento eleitoral do concelho de Óbidos e cidadãos nacionais menores residentes no concelho de Óbidos  2027",
+   "prazo_propostas": "10 dias.",
+   "cpv": "66512000-2, Serviços de seguros de acidentes e de saúde",
+   "classe": "B"
   },
   {
    "origem": "BASE",
@@ -83,10 +102,86 @@
    "classe": "B"
   },
   {
+   "origem": "BASE",
+   "id": "463316",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463316",
+   "titulo": "Renovação de licenças de soluções de segurança informática Anti Vírus Cortex XDR Pro e xDome",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Unidade Local de Saúde do Tâmega e Sousa, EPE",
+   "preco_base": 135000.0,
+   "publicado": "2026-12-30",
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "objeto": "Renovação de licenças de soluções de segurança informática Anti Vírus Cortex XDR Pro e xDome",
+   "prazo_propostas": "9 dias.",
+   "cpv": "72910000-2, Serviços informáticos de segurança",
+   "classe": "B"
+  },
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/2326000040-aquisicao-de-servicos-de-backup-para-fe-ted-47f813ca8ceaaa8a",
+   "titulo": "2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029)",
+   "titulo_en": "2326000040 - Acquisition of Backup Services for Microsoft 365 tools (2027-2029)",
+   "titulo_pt": "2326000040 - Aquisição de Serviços de backup para ferramentas Microsoft 365 (2027-2029)",
+   "entidade": "Instituto de Informática, IP",
+   "preco_base": null,
+   "publicado": "Dec 31, 2026",
+   "prazo_propostas": null,
+   "procedimento": null,
+   "cpv": null,
+   "n_dr": null,
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "classe": "B"
+  },
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/aquisicao-de-uma-solucao-integrada-de-software-de-ted-4c22adcc899673ee",
+   "titulo": "Aquisição de uma solução integrada de software de gestão orçamental, financeira, contabilística e de recursos humanos e serviços associados para Entidades do GRM - Processo n.º DRI-49/CP/2026",
+   "titulo_en": "Acquisition of an integrated software solution for budget, financial, accounting, and human resources management and associated services for GRM Entities - Process No. DRI-49/CP/2026",
+   "titulo_pt": "Aquisição de uma solução integrada de software de gestão orçamental, financeira, contabilística e de recursos humanos e serviços associados para Entidades do GRM - Processo n.º DRI-49/CP/2026",
+   "entidade": "Secretaria Regional das Finanças",
+   "preco_base": null,
+   "publicado": "Dec 31, 2026",
+   "prazo_propostas": null,
+   "procedimento": null,
+   "cpv": null,
+   "n_dr": null,
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "classe": "B"
+  },
+  {
+   "origem": "BidsFactory",
+   "url": "https://bidsfactory.com/en/tenders/aquisicao-de-servicos-de-desenvolvimento-de-softwa-ted-6eafe9eabf7b3169",
+   "titulo": "Aquisição de Serviços de desenvolvimento de software nas áreas da gestão municipal e dos serviços de suporte à respetiva atividade, para diversos projetos do Município de Cascais.",
+   "titulo_en": "Acquisition of Software Development Services in the areas of municipal management and support services for its activity, for various projects of the Municipality of Cascais.",
+   "titulo_pt": "Aquisição de Serviços de desenvolvimento de software nas áreas da gestão municipal e dos serviços de suporte à respetiva atividade, para diversos projetos do Município de Cascais.",
+   "entidade": "Município de Cascais",
+   "preco_base": null,
+   "publicado": "Dec 31, 2026",
+   "prazo_propostas": null,
+   "procedimento": null,
+   "cpv": null,
+   "n_dr": null,
+   "categorias": [
+    "software_ti"
+   ],
+   "minho": false,
+   "classe": "B"
+  },
+  {
    "origem": "BidsFactory",
    "url": "https://bidsfactory.com/en/tenders/licenciamento-de-software-dgeg-ted-5d26a3ddcdc0459c",
    "titulo": "Licenciamento de software DGEG",
-   "titulo_en": "DGEG software licensing",
+   "titulo_en": "DGEG Software Licensing",
    "titulo_pt": "Licenciamento de software DGEG",
    "entidade": "Entidade de Serviços Partilhados da Administração Pública, IP",
    "preco_base": null,
@@ -225,13 +320,14 @@
    "entidade": "Companhia Carris de Ferro de Lisboa, EM, SA",
    "preco_base": 4669735.0,
    "publicado": "2026-12-30",
+   "n_dr": null,
+   "cpv": "79714000-2, Serviços de vigilância",
+   "prazo_propostas": "-",
    "categorias": [
     "projeto"
    ],
    "minho": false,
    "objeto": "Aquisição de serviços de fiscalização no âmbito da atividade de transporte público prestada pela CARRIS",
-   "prazo_propostas": "-",
-   "cpv": "79714000-2, Serviços de vigilância",
    "classe": "C"
   },
   {
@@ -250,6 +346,42 @@
    "categorias": [],
    "minho": true,
    "objeto": "PRC_0309/2026_GAE-P1310 - Acordo-Quadro de Aquisição de Serviços de Elaboração de Estudos e Projetos de Renovação de Infraestruturas de Água e Águas Residuais",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "463325",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463325",
+   "titulo": "Aquisição de kits mini percutânea",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Unidade Local Saúde de Braga, E.P.E.",
+   "preco_base": 74400.0,
+   "publicado": "2026-12-30",
+   "categorias": [],
+   "minho": true,
+   "objeto": "Aquisição de kits mini percutânea",
+   "prazo_propostas": "12 dias.",
+   "cpv": "33140000-3, Material médico de consumo",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "463324",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463324",
+   "titulo": "Empreitada de remodelação da Área Científica de Energia do Pavilhão de Eletricidade do Instituto Superior Técnico",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Instituto Superior Técnico",
+   "preco_base": 190000.0,
+   "publicado": "2026-12-30",
+   "categorias": [
+    "eletricidade"
+   ],
+   "minho": false,
+   "objeto": "Empreitada de remodelação da Área Científica de Energia do Pavilhão de Eletricidade do Instituto Superior Técnico",
+   "prazo_propostas": "20 dias.",
+   "cpv": "45262650-2, Obras de revestimento",
    "classe": "C"
   },
   {
@@ -377,13 +509,12 @@
    "preco_base": 611735.0,
    "publicado": "2026-12-28",
    "n_dr": null,
-   "cpv": "72500000-0, Serviços relacionados com a informática",
+   "cpv": null,
    "prazo_propostas": "2027-01-04",
    "categorias": [
     "software_ti"
    ],
    "minho": false,
-   "objeto": "(DAG) Aquisição de serviços de desenvolvimento de novas funcionalidades no Portal Inspeção+, do INFARMED, I.P. (PRR) (20260268)",
    "classe": "C"
   },
   {
@@ -411,7 +542,7 @@
    "titulo": "Aquisição contínua e faseada de diverso Material Elétrico",
    "tipo_ato": "Anúncio de procedimento",
    "procedimento": "Concurso público",
-   "entidade": "Universidade do Algarve",
+   "entidade": "Universidade do Algarve ",
    "preco_base": 33235.0,
    "publicado": "2026-12-28",
    "n_dr": null,
@@ -562,11 +693,10 @@
    "preco_base": 885000.0,
    "publicado": "2026-12-24",
    "n_dr": null,
-   "cpv": "45233224-5, Construção de estrada com faixa de rodagem dupla",
+   "cpv": null,
    "prazo_propostas": "2027-01-15",
    "categorias": [],
    "minho": true,
-   "objeto": "PO 626/2026 – Arruamento de ligação de Vilafonche (EN 303) a Parada – Fase 1C e Fase 1D – Execução de obras de urbanização",
    "classe": "C"
   },
   {
@@ -588,6 +718,26 @@
    ],
    "minho": false,
    "objeto": "Empreitada - L. NORTE - ENTRONCAMENTO - PARQUE SOLAR FOTOVOLTAICO E ADAPTAÇÃO DA SUBESTAÇÃO - FASE1 (ATÉ 9MWP)",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "463294",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463294",
+   "titulo": "Ações para a melhoria da Eficiência Energética do Edifício Sede da APA - AQS e Fotovoltaico",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Agência Portuguesa do Ambiente, IP",
+   "preco_base": 261207.12,
+   "publicado": "2026-12-30",
+   "n_dr": null,
+   "cpv": "45453000-7, Obras de revisão e recuperação",
+   "prazo_propostas": "2027-01-19",
+   "categorias": [
+    "fotovoltaico"
+   ],
+   "minho": false,
+   "objeto": "Ações para a melhoria da Eficiência Energética do Edifício Sede da APA - AQS e Fotovoltaico",
    "classe": "C"
   },
   {
@@ -629,6 +779,24 @@
    ],
    "minho": false,
    "objeto": "Licenciamento de software DGEG",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "463258",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463258",
+   "titulo": "Aquisição de Reagentes para Trombose e Hemostase com colocação de equipamento (2027-2030)",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso público",
+   "entidade": "Unidade Local de Saúde do Alto Minho, EPE",
+   "preco_base": 684482.13,
+   "publicado": "2026-12-30",
+   "n_dr": null,
+   "cpv": "33696000-5, Reagentes e meios de contraste",
+   "prazo_propostas": "2027-01-27",
+   "categorias": [],
+   "minho": true,
+   "objeto": "Aquisição de Reagentes para Trombose e Hemostase com colocação de equipamento (2027-2030)",
    "classe": "C"
   },
   {
@@ -691,6 +859,42 @@
   },
   {
    "origem": "BASE",
+   "id": "461620",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461620",
+   "titulo": "Conceção e Construção do Parque Habitacional - 1.º Direito - Núcleo de Vila Cova",
+   "tipo_ato": "Anúncio de Alteração",
+   "procedimento": "Concurso público",
+   "entidade": "Município de Barcelos",
+   "preco_base": 1876008.0,
+   "publicado": "2026-12-30",
+   "n_dr": null,
+   "cpv": "45210000-2, Construção de edifícios",
+   "prazo_propostas": "2027-01-29",
+   "categorias": [],
+   "minho": true,
+   "objeto": "Conceção e Construção do Parque Habitacional - 1.º Direito - Núcleo de Vila Cova",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "461619",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=461619",
+   "titulo": "Conceção e Construção do Parque Habitacional - 1.º Direito - Núcleo de Cambeses",
+   "tipo_ato": "Anúncio de Alteração",
+   "procedimento": "Concurso público",
+   "entidade": "Município de Barcelos",
+   "preco_base": 1505504.4,
+   "publicado": "2026-12-30",
+   "n_dr": null,
+   "cpv": "45210000-2, Construção de edifícios",
+   "prazo_propostas": "2027-01-29",
+   "categorias": [],
+   "minho": true,
+   "objeto": "Conceção e Construção do Parque Habitacional - 1.º Direito - Núcleo de Cambeses",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
    "id": "462257",
    "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=462257",
    "titulo": "CAMPUS DO PRAGAL - EDFIFÍCIO 6 - INSTALAÇÃO DE SISTEMA DE EXTINÇÃO DE INCÊNDIOS",
@@ -716,7 +920,7 @@
    "titulo": "Aquisição de serviços para implementação, suporte e evolução da solução SailPoint Identity Security Cloud",
    "tipo_ato": "Anúncio de procedimento",
    "procedimento": "Concurso público",
-   "entidade": "BANCO DE PORTUGAL",
+   "entidade": "Banco de Portugal",
    "preco_base": 318050.0,
    "publicado": "2026-12-30",
    "n_dr": null,
@@ -761,14 +965,13 @@
    "preco_base": 165000.0,
    "publicado": "2026-12-24",
    "n_dr": null,
-   "cpv": "71540000-5, Serviços de gestão de obras",
+   "cpv": null,
    "prazo_propostas": "2027-02-03",
    "categorias": [
     "projeto",
     "fotovoltaico"
    ],
    "minho": false,
-   "objeto": "Aquisição de Serviços de Assessoria, Fiscalização e Coordenação de Segurança em Obra da Empreitada de Execução de Coberturas e Painéis Fotovoltaicos para o Parque de Material e Oficinas do Sistema de Mobilidade do Mondego",
    "classe": "C"
   },
   {
@@ -782,13 +985,32 @@
    "preco_base": 2050000.0,
    "publicado": "2026-12-24",
    "n_dr": null,
-   "cpv": "45261000-4, Edificação de vigamentos e coberturas e obras conexas",
+   "cpv": null,
    "prazo_propostas": "2027-02-03",
    "categorias": [
     "fotovoltaico"
    ],
    "minho": false,
-   "objeto": "Empreitada de Execução de Coberturas e Painéis Fotovoltaicos para o Parque de Material e Oficinas do Sistema de Mobilidade do Mondego",
+   "classe": "C"
+  },
+  {
+   "origem": "BASE",
+   "id": "463270",
+   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463270",
+   "titulo": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para prestação de serviços da E-REDES Distribuição de Eletricidade S.A.",
+   "tipo_ato": "Anúncio de procedimento",
+   "procedimento": "Concurso limitado por prévia qualificação",
+   "entidade": "E-REDES - (EDP DISTRIBUIÇAO- ENERGIA, SA)",
+   "preco_base": null,
+   "publicado": "2026-12-30",
+   "n_dr": null,
+   "cpv": "45231400-9, Construção de linhas para o transporte de electricidade",
+   "prazo_propostas": "2027-12-31",
+   "categorias": [
+    "eletricidade"
+   ],
+   "minho": false,
+   "objeto": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para prestação de serviços da E-REDES Distribuição de Eletricidade S.A.",
    "classe": "C"
   },
   {
@@ -798,7 +1020,7 @@
    "titulo": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para fornecimento de materiais para E-REDES Distribuição de Eletricidade S.A.",
    "tipo_ato": "Anúncio de procedimento",
    "procedimento": "Concurso limitado por prévia qualificação",
-   "entidade": "E-REDES - Distribuição de Eletricidade, S.A.",
+   "entidade": "E-REDES - (EDP DISTRIBUIÇAO- ENERGIA, SA)",
    "preco_base": null,
    "publicado": "2026-12-28",
    "n_dr": null,
@@ -809,42 +1031,6 @@
    ],
    "minho": false,
    "objeto": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para fornecimento de materiais para E-REDES Distribuição de Eletricidade S.A.",
-   "classe": "C"
-  },
-  {
-   "origem": "BASE",
-   "id": "463258",
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463258",
-   "titulo": "Aquisição de Reagentes para Trombose e Hemostase com colocação de equipamento (2027-2030)",
-   "tipo_ato": "Anúncio de procedimento",
-   "procedimento": "Concurso público",
-   "entidade": "Unidade Local de Saúde do Alto Minho, EPE",
-   "preco_base": 684482.13,
-   "publicado": "2026-12-30",
-   "categorias": [],
-   "minho": true,
-   "objeto": "Aquisição de Reagentes para Trombose e Hemostase com colocação de equipamento (2027-2030)",
-   "prazo_propostas": "28 dias.",
-   "cpv": "33696000-5, Reagentes e meios de contraste",
-   "classe": "C"
-  },
-  {
-   "origem": "BASE",
-   "id": "463270",
-   "url": "https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463270",
-   "titulo": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para prestação de serviços da E-REDES Distribuição de Eletricidade S.A.",
-   "tipo_ato": "Anúncio de procedimento",
-   "procedimento": "Concurso limitado por prévia qualificação",
-   "entidade": "E-REDES - Distribuição de Eletricidade, S.A.",
-   "preco_base": null,
-   "publicado": "2026-12-30",
-   "categorias": [
-    "eletricidade"
-   ],
-   "minho": false,
-   "objeto": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para prestação de serviços da E-REDES Distribuição de Eletricidade S.A.",
-   "prazo_propostas": "366 dias.",
-   "cpv": "45231400-9, Construção de linhas para o transporte de electricidade",
    "classe": "C"
   },
   {
@@ -934,63 +1120,6 @@
    "n_dr": null,
    "categorias": [
     "fotovoltaico"
-   ],
-   "minho": false,
-   "classe": "C"
-  },
-  {
-   "origem": "BidsFactory",
-   "url": "https://bidsfactory.com/en/tenders/06sqf2016-beneficiacao-de-transformadores-de-poten-base_gov_pt-670ea8ce311fee89",
-   "titulo": "06/SQF/2016 » Beneficiação de Transformadores de Potência e Reatâncias de Neutro da E-REDES – Distribuição de Eletricidade, S.A.",
-   "titulo_en": "06/SQF/2016 » Refurbishment of Power Transformers and Neutral Reactors of E-REDES – Electricity Distribution, S.A.",
-   "titulo_pt": "06/SQF/2016 » Beneficiação de Transformadores de Potência e Reatâncias de Neutro da E-REDES – Distribuição de Eletricidade, S.A.",
-   "entidade": "E-Redes - Distribuição de Eletricidade SA",
-   "preco_base": 0.0,
-   "publicado": "Feb 4, 2026",
-   "prazo_propostas": null,
-   "procedimento": "Establishment of a qualification system",
-   "cpv": "50532200-5",
-   "n_dr": "2624/2026",
-   "categorias": [
-    "eletricidade"
-   ],
-   "minho": false,
-   "classe": "C"
-  },
-  {
-   "origem": "BidsFactory",
-   "url": "https://bidsfactory.com/en/tenders/01sqf2022-sistema-de-qualificacao-de-fornecedores-base_gov_pt-adb346effe7cf619",
-   "titulo": "01/SQF/2022 » Sistema de Qualificação de Fornecedores por tipologia de Obras e Serviços na rede de distribuição da E-REDES – Distribuição de Eletricidade, S.A.",
-   "titulo_en": "01/SQF/2022 » Supplier Qualification System by type of Works and Services in the distribution network of E-REDES – Electricity Distribution, S.A.",
-   "titulo_pt": "01/SQF/2022 » Sistema de Qualificação de Fornecedores por tipologia de Obras e Serviços na rede de distribuição da E-REDES – Distribuição de Eletricidade, S.A.",
-   "entidade": "E-Redes - Distribuição de Eletricidade SA",
-   "preco_base": 0.0,
-   "publicado": "Jan 30, 2026",
-   "prazo_propostas": null,
-   "procedimento": "Establishment of a qualification system",
-   "cpv": "45231400-9",
-   "n_dr": "2159/2026",
-   "categorias": [
-    "eletricidade"
-   ],
-   "minho": false,
-   "classe": "C"
-  },
-  {
-   "origem": "BidsFactory",
-   "url": "https://bidsfactory.com/en/tenders/republicacao-anual-do-anuncio-dos-sistemas-de-qual-base_gov_pt-7e700e9d1b0ddf48",
-   "titulo": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para prestação de serviços da E-REDES Distribuição de Eletricidade S.A.",
-   "titulo_en": "Annual republication of the announcement of Supplier Qualification Systems (SQS) for the provision of services by E-REDES Distribuição de Eletricidade S.A.",
-   "titulo_pt": "Republicação anual do anúncio dos Sistemas de Qualificação de Fornecedores (SQF) para prestação de serviços da E-REDES Distribuição de Eletricidade S.A.",
-   "entidade": "E-Redes - Distribuição de Eletricidade SA",
-   "preco_base": 0.0,
-   "publicado": "Jan 23, 2026",
-   "prazo_propostas": null,
-   "procedimento": "Instituição de sistema de qualificação",
-   "cpv": "45231400-9",
-   "n_dr": "1523/2026",
-   "categorias": [
-    "eletricidade"
    ],
    "minho": false,
    "classe": "C"
