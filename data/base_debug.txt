@@ -1,18 +1,16 @@
 title='Pesquisa'
-pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=156.0&query=tipocontrato%3D0%26desdedatapublicacao%3D28-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
-pagina 1 (DOM): 25 linhas; primeira pub=30-12-2026; ultima pub=30-12-2026
-exemplo=[{'origem': 'BASE', 'id': '463334', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463334', 'titulo': 'Atribuição do direito de exploração da atividade publicitária nos autocarros da MOBI Viseu Dão Lafões', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Comunidade Intermunicipal Viseu Dão Lafões', 'preco_base': None, 'publicado': '30-12-2026'}, {'origem': 'BASE', 'id': '463333', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463333', 'titulo': 'Fornecimento de Energia Elétrica em Média Tensão (MT) e Baixa Tensão Especial (BTE) para Edifícios Municipais', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Município do Bombarral', 'preco_base': 210190.0, 'publicado': '30-12-2026'}]
-form_base={'type': 'search_anuncios', 'version': '156.0', 'query': 'tipocontrato=0&desdedatapublicacao=28-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
-ajax status=200 inicio='\t\t\t\t\t{ "total": 257504, "items": [{"contractingProcedureType":"Concurso público","drPublicationDate":"30-12-2026","contractDesignation":"Atribuição do direito de exploração da atividade publicitária nos autocarros da MOBI Viseu Dão Lafões","basePrice":null,"proposalDeadline":"20-01-2027","contractingEntity":"Comunidade Intermunicipal Viseu Dão Lafões","id":463334,"type":"Anúncio de procedimento"},{"contractingProcedureType":"Concurso público","drPublicationDate":"30-12-2026","contractDesignation":"Fornecimento de Energia Elétrica em Média Tensão (MT) e Baixa Tensão Especial (BTE) para Edifício'
-pagina 1 (ajax): 20 linhas; ultima pub=30-12-2026
+pedidos ajax capturados=1; https://www.base.gov.pt/Base4/pt/resultados/ :: type=search_anuncios&version=156.0&query=tipocontrato%3D0%26desdedatapublicacao%3D29-12-2026%26tipoacto%3D0%26tipomodelo%3D0&sort=-drPublicationDate&page=0&size=25
+pagina 1 (DOM): 25 linhas; primeira pub=31-12-2026; ultima pub=31-12-2026
+exemplo=[{'origem': 'BASE', 'id': '463361', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463361', 'titulo': 'Prestação de serviços de limpeza urbana na Freguesia de Espinho 2027', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'Freguesia de Espinho', 'preco_base': 215000.0, 'publicado': '31-12-2026'}, {'origem': 'BASE', 'id': '463360', 'url': 'https://www.base.gov.pt/Base4/pt/detalhe/?type=anuncios&id=463360', 'titulo': 'Aquisição Centralizada de Serviços de Subscrição de Plataforma Electronica de Contratação Pública', 'tipo_ato': 'Anúncio de procedimento', 'procedimento': 'Concurso público', 'entidade': 'IAPMEI - Agência para a Competitividade e Inovação, IP', 'preco_base': 13800.0, 'publicado': '31-12-2026'}]
+form_base={'type': 'search_anuncios', 'version': '156.0', 'query': 'tipocontrato=0&desdedatapublicacao=29-12-2026&tipoacto=0&tipomodelo=0', 'sort': '-drPublicationDate', 'page': '0', 'size': '25'}
+ajax status=200 inicio='\t\t\t\t\t{ "total": 257526, "items": [{"contractingProcedureType":"Concurso público","drPublicationDate":"31-12-2026","contractDesignation":"Prestação de serviços de limpeza urbana na Freguesia de Espinho 2027","basePrice":"215.000,00 €","proposalDeadline":"05-01-2027","contractingEntity":"Freguesia de Espinho","id":463361,"type":"Anúncio de procedimento"},{"contractingProcedureType":"Concurso público","drPublicationDate":"31-12-2026","contractDesignation":"Aquisição Centralizada de Serviços de Subscrição de Plataforma Electronica de Contratação Pública","basePrice":"13.800,00 €","proposalDeadline'
+pagina 1 (ajax): 20 linhas; ultima pub=31-12-2026
 pagina 2 (ajax): 20 linhas; ultima pub=30-12-2026
 pagina 3 (ajax): 20 linhas; ultima pub=30-12-2026
 pagina 4 (ajax): 20 linhas; ultima pub=30-12-2026
-pagina 5 (ajax): 20 linhas; ultima pub=29-12-2026
-pagina 6 (ajax): 20 linhas; ultima pub=29-12-2026
+pagina 5 (ajax): 20 linhas; ultima pub=30-12-2026
+pagina 6 (ajax): 20 linhas; ultima pub=30-12-2026
 pagina 7 (ajax): 20 linhas; ultima pub=29-12-2026
-pagina 8 (ajax): 20 linhas; ultima pub=28-12-2026
-pagina 9 (ajax): 20 linhas; ultima pub=28-12-2026
+pagina 8 (ajax): 20 linhas; ultima pub=29-12-2026
+pagina 9 (ajax): 20 linhas; ultima pub=29-12-2026
 pagina 10 (ajax): 20 linhas; ultima pub=28-12-2026
-pagina 11 (ajax): 20 linhas; ultima pub=28-12-2026
-pagina 12 (ajax): 20 linhas; ultima pub=24-12-2026
